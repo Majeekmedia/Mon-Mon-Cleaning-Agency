@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+          tailwind.config = {
+            darkMode: "class",
+            theme: {
+              extend: {
+                "colors": {
+                        "error": "#ba1a1a",
+                        "surface-dim": "#dcd9d9",
+                        "surface-bright": "#fcf9f8",
+                        "tertiary": "#763527",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-container": "#4c6a62",
+                        "inverse-surface": "#313030",
+                        "surface-container": "#f0eded",
+                        "secondary": "#46645c",
+                        "primary": "#005344",
+                        "outline-variant": "#bec9c4",
+                        "secondary-fixed": "#c8eade",
+                        "secondary-fixed-dim": "#adcec3",
+                        "on-primary-fixed": "#00201a",
+                        "on-background": "#1c1b1b",
+                        "surface-tint": "#006b59",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#81d6c0",
+                        "tertiary-container": "#934c3c",
+                        "background": "#fcf9f8",
+                        "outline": "#6e7975",
+                        "primary-container": "#006d5b",
+                        "tertiary-fixed": "#ffdad3",
+                        "on-surface": "#1c1b1b",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb4a4",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-tertiary-fixed": "#3b0902",
+                        "on-secondary-fixed": "#01201a",
+                        "surface": "#fcf9f8",
+                        "surface-container-low": "#f6f3f2",
+                        "surface-container-high": "#eae7e7",
+                        "secondary-container": "#c8eade",
+                        "on-tertiary-fixed-variant": "#743425",
+                        "inverse-on-surface": "#f3f0ef",
+                        "on-primary-container": "#96ebd5",
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#ffd1c7",
+                        "on-primary-fixed-variant": "#005143",
+                        "on-primary": "#ffffff",
+                        "on-surface-variant": "#3e4945",
+                        "surface-variant": "#e5e2e1",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#9df3dc",
+                        "inverse-primary": "#81d6c0",
+                        "on-secondary-fixed-variant": "#2e4c44"
+                },
+                "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                },
+                "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                }
+              },
+            },
+          }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-shift-surface-container-low {
+            background-color: #f6f3f2;
+        }
+        @media (max-width: 1024px) {
+            .sidebar-collapsed {
+                transform: translateX(-100%);
+            }
+            .main-content-expanded {
+                margin-left: 0;
+            }
+        }
+    </style>
+</head>
+<body class="bg-[#FCF9F8] dark:bg-[#1C1B1B] font-body text-on-surface overflow-x-hidden">
+<!-- Responsive Navigation - Mobile Header -->
+<div class="lg:hidden fixed top-0 w-full z-50 bg-[#FCF9F8]/90 dark:bg-[#1C1B1B]/90 backdrop-blur-md px-6 py-4 flex justify-between items-center border-b border-outline-variant/10">
+<div class="font-headline font-bold text-primary text-xl">Mon Mon</div>
+<button class="text-primary p-2" onclick="document.getElementById('side-nav').classList.toggle('-translate-x-full')">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<!-- Sidebar Navigation -->
+<aside class="fixed left-0 top-0 bottom-0 w-64 bg-[#FCF9F8] dark:bg-[#1C1B1B] border-r-0 flex flex-col py-6 space-y-4 z-40 transition-transform duration-300 -translate-x-full lg:translate-x-0 font-inter text-sm" id="side-nav">
+<div class="px-8 py-2">
+<div class="font-headline font-bold text-[#005344] text-2xl tracking-tighter">Mon Mon</div>
+</div>
+<div class="px-8 mt-4 mb-6">
+<div class="text-[#1C1B1B]/70 dark:text-[#FCF9F8]/70 font-inter text-xs uppercase tracking-widest">Welcome back</div>
+<div class="text-[#006D5B] font-headline font-bold text-lg">Your Pristine Space Awaits</div>
+</div>
+<nav class="flex-1 flex flex-col">
+<!-- Active Tab: Dashboard -->
+<a class="flex items-center gap-3 px-8 py-3 text-[#005344] font-bold border-r-2 border-[#005344] bg-[#006D5B]/5 hover:bg-[#006D5B]/10 transition-all focus:ring-2 focus:ring-[#006D5B]" href="/dashboard">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-8 py-3 text-[#1C1B1B]/70 dark:text-[#FCF9F8]/70 hover:bg-[#006D5B]/10 transition-all focus:ring-2 focus:ring-[#006D5B]" href="/bookings">
+<span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+<span>My Bookings</span>
+</a>
+<a class="flex items-center gap-3 px-8 py-3 text-[#1C1B1B]/70 dark:text-[#FCF9F8]/70 hover:bg-[#006D5B]/10 transition-all focus:ring-2 focus:ring-[#006D5B]" href="/settings">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span>Settings</span>
+</a>
+<a class="flex items-center gap-3 px-8 py-3 text-[#1C1B1B]/70 dark:text-[#FCF9F8]/70 hover:bg-[#006D5B]/10 transition-all focus:ring-2 focus:ring-[#006D5B]" href="/support">
+<span class="material-symbols-outlined" data-icon="help_outline">help_outline</span>
+<span>Support</span>
+</a>
+</nav>
+<div class="px-6 pb-4 space-y-4">
+<a class="w-full bg-[#005344] text-white py-3 rounded-xl font-medium shadow-lg flex items-center justify-center gap-2 transition-transform active:scale-95" href="/booking">
+<span class="material-symbols-outlined text-sm">add</span>
+                Book New Service
+            </a>
+<div class="pt-4 border-t border-zinc-200/10">
+<a class="text-[#1C1B1B]/70 dark:text-[#FCF9F8]/70 hover:bg-[#006D5B]/10 rounded-xl px-4 py-3 flex items-center gap-3 font-medium transition-all" href="/logout">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span>Logout</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="lg:ml-64 min-h-screen p-6 md:p-8 lg:p-12 pt-24 lg:pt-12">
+<!-- Header -->
+<header class="flex flex-col md:flex-row md:justify-between md:items-end gap-6 mb-12">
+<div>
+<h1 class="text-3xl md:text-4xl font-extrabold font-headline text-primary tracking-tight mb-2">Good morning, Alexander.</h1>
+<p class="text-on-surface-variant font-medium">Your home is currently scheduled for maintenance in 2 days.</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container shadow-sm border border-outline-variant/15">
+<img alt="User Profile" data-alt="close-up portrait of a professional man with a clean beard and friendly expression in natural daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3zwU_xbsFkcN97OLC5KnilOTcVGT3Lnw9d1p03s3k5ARpC4GCye2Iwj-CELurLKD7OI2DlmYiVsguHaIEqYXYCsSLlDvZKRasyNCqo9GQNNUPYZ8F7fqYYwG-rWLc7RxW7ma58hz7axXw3i_t6sirHjBFlA7ajv-S_TXNEGLX0jMjS7ndMSlikkx4eMgNvDYHvc3ha4pt2bSuSaoOEFXiUyIRRWtbcjiK7blfKdpX_NIk4oDPTYHS9zN1XpBx2seFnZqNfgpOsrM"/>
+</div>
+</div>
+</header>
+<!-- Stats Grid -->
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 mb-12">
+<div class="bg-surface-container-lowest p-4 md:p-6 rounded-xl border border-outline-variant/15 transition-all duration-300 hover:shadow-lg hover:shadow-black/5">
+<div class="flex items-center justify-between mb-4">
+<span class="p-2 bg-emerald-50 rounded-lg text-primary">
+<span class="material-symbols-outlined text-xl md:text-2xl">event_available</span>
+</span>
+<span class="text-[10px] md:text-xs font-bold text-primary tracking-widest uppercase">Active</span>
+</div>
+<div class="text-2xl md:text-3xl font-extrabold font-headline text-on-surface">02</div>
+<div class="text-[10px] md:text-xs font-medium text-zinc-500 mt-1 uppercase tracking-wider">Bookings Scheduled</div>
+</div>
+<div class="bg-surface-container-lowest p-4 md:p-6 rounded-xl border border-outline-variant/15 transition-all duration-300 hover:shadow-lg hover:shadow-black/5">
+<div class="flex items-center justify-between mb-4">
+<span class="p-2 bg-emerald-50 rounded-lg text-primary">
+<span class="material-symbols-outlined text-xl md:text-2xl">task_alt</span>
+</span>
+<span class="text-[10px] md:text-xs font-bold text-zinc-400 tracking-widest uppercase">Lifetime</span>
+</div>
+<div class="text-2xl md:text-3xl font-extrabold font-headline text-on-surface">48</div>
+<div class="text-[10px] md:text-xs font-medium text-zinc-500 mt-1 uppercase tracking-wider">Completed Services</div>
+</div>
+<div class="bg-surface-container-lowest p-4 md:p-6 rounded-xl border border-outline-variant/15 transition-all duration-300 hover:shadow-lg hover:shadow-black/5">
+<div class="flex items-center justify-between mb-4">
+<span class="p-2 bg-emerald-50 rounded-lg text-primary">
+<span class="material-symbols-outlined text-xl md:text-2xl">stars</span>
+</span>
+<span class="text-[10px] md:text-xs font-bold text-emerald-600 tracking-widest uppercase">Platinum</span>
+</div>
+<div class="text-2xl md:text-3xl font-extrabold font-headline text-on-surface">2,450</div>
+<div class="text-[10px] md:text-xs font-medium text-zinc-500 mt-1 uppercase tracking-wider">Loyalty Points</div>
+</div>
+<div class="bg-surface-container-lowest p-4 md:p-6 rounded-xl border border-outline-variant/15 transition-all duration-300 hover:shadow-lg hover:shadow-black/5">
+<div class="flex items-center justify-between mb-4">
+<span class="p-2 bg-emerald-50 rounded-lg text-primary">
+<span class="material-symbols-outlined text-xl md:text-2xl">payments</span>
+</span>
+<span class="text-[10px] md:text-xs font-bold text-zinc-400 tracking-widest uppercase">YTD</span>
+</div>
+<div class="text-2xl md:text-3xl font-extrabold font-headline text-on-surface">$1,840</div>
+<div class="text-[10px] md:text-xs font-medium text-zinc-500 mt-1 uppercase tracking-wider">Total Investment</div>
+</div>
+</div>
+<!-- Main Dashboard Bento Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Upcoming Booking Card -->
+<div class="lg:col-span-2 space-y-8">
+<div class="bg-primary overflow-hidden rounded-2xl relative min-h-[350px] md:min-h-[400px] flex flex-col justify-end p-6 md:p-8 text-white group">
+<div class="absolute inset-0 z-0 opacity-40 group-hover:scale-105 transition-transform duration-700">
+<img class="w-full h-full object-cover" data-alt="sun-drenched luxury living room with high-end furniture and pristine white surfaces in a modern minimalist style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkdCqSrQ7O2mYF_enKbGEkIxid7bNJimEYik1AXxIcUM_qsRNeOimFqzuIMO5DJYqWUmSFfhegTxpyVRSKbcXPc6J2_8XOLgPVfecvno0HHVyo4Jbo6RWFKE2Js8nXfkmYgwQz7ssxT5_wm-qxtAeLlk6UsbYuCRQ8Jm-0i6G5IPfiw0KrBBvhvYT8nJogZ3JrI5EyM3s74d9LtEFmqJwfvXeyvyVypRJCdUjDic4BokM9crRb9Ox2hpMilVd23Y5zg4KmDN0GzZo"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/40 to-transparent z-10"></div>
+<div class="relative z-20">
+<div class="flex items-center gap-2 mb-4">
+<span class="bg-white/20 backdrop-blur-md px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest">Next Arrival</span>
+</div>
+<h2 class="text-3xl md:text-4xl font-extrabold font-headline mb-2">Deep Mon Mon Clean</h2>
+<p class="text-primary-fixed-dim font-medium mb-6 md:mb-8 max-w-md text-sm md:text-base">Our signature comprehensive service. Restoration of all primary living areas and master suite.</p>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4 p-4 md:p-6 bg-white/10 backdrop-blur-xl rounded-xl border border-white/10">
+<div>
+<div class="text-[10px] md:text-xs text-white/60 uppercase tracking-tighter mb-1">Date</div>
+<div class="font-bold text-sm md:text-base">Oct 24, 2024</div>
+</div>
+<div>
+<div class="text-[10px] md:text-xs text-white/60 uppercase tracking-tighter mb-1">Time</div>
+<div class="font-bold text-sm md:text-base">09:00 AM</div>
+</div>
+<div class="flex items-center gap-3 col-span-2 md:col-span-1">
+<div class="w-8 h-8 rounded-full bg-white/20 overflow-hidden">
+<img data-alt="professional cleaning staff headshot smiling in clean uniform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAald9tOz6E6hr3lLvBeg5KooHH2Y8XHCwWhaBLHrQJVGyWnKXt84aSZV71ZfNjuqnPySwBmtsxzOt1moJ19NA7KopU3mMhp0IXKdBfOL5rD3uBleE4qIRtMohaGYdlB1Ub0mgqk_9auPUnxMszgx42Vg8eRc9-dXbqFkNdUFwRhJhEvLUGafKUF1Sb12iUcgzu6JHkxxl_4wSjcEeHeuhO7BAtFiQqQpHM7BiStnOX1ULzMLjYn45WWJpGNx8Jq2tyqEa8gLyJ03o"/>
+</div>
+<div>
+<div class="text-[10px] md:text-xs text-white/60 uppercase tracking-tighter mb-1">Professional</div>
+<div class="font-bold text-sm md:text-base">Elena R.</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Recent Activity -->
+<div>
+<div class="flex items-center justify-between mb-6">
+<h3 class="text-xl font-bold font-headline text-primary">Recent Sanctuary Reports</h3>
+<a class="text-sm font-semibold text-primary underline underline-offset-4" href="/history">View History</a>
+</div>
+<div class="space-y-4">
+<div class="bg-surface-container-low p-4 md:p-5 rounded-xl flex items-center justify-between group hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 md:w-12 md:h-12 rounded-lg bg-emerald-100 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined">auto_fix_high</span>
+</div>
+<div>
+<div class="font-bold text-on-surface text-sm md:text-base">Standard Maintenance</div>
+<div class="text-xs text-zinc-500">Oct 10, 2024 • Marcus V.</div>
+</div>
+</div>
+<div class="text-right">
+<div class="font-bold text-emerald-800 text-sm md:text-base">$140.00</div>
+<div class="text-[10px] uppercase font-bold text-zinc-400">Paid</div>
+</div>
+</div>
+<div class="bg-surface-container-low p-4 md:p-5 rounded-xl flex items-center justify-between group hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 md:w-12 md:h-12 rounded-lg bg-emerald-100 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined">deck</span>
+</div>
+<div>
+<div class="font-bold text-on-surface text-sm md:text-base">Exterior Refinement</div>
+<div class="text-xs text-zinc-500">Sep 28, 2024 • Elena R.</div>
+</div>
+</div>
+<div class="text-right">
+<div class="font-bold text-emerald-800 text-sm md:text-base">$210.00</div>
+<div class="text-[10px] uppercase font-bold text-zinc-400">Paid</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Side Bento Area -->
+<div class="space-y-8">
+<!-- Quick Actions -->
+<div class="bg-surface-container-low p-6 md:p-8 rounded-2xl">
+<h3 class="text-lg font-bold font-headline text-primary mb-6">Quick Actions</h3>
+<div class="grid grid-cols-1 gap-4">
+<a class="flex items-center justify-between p-4 bg-[#005344] text-white rounded-xl transition-transform active:scale-95 text-left group" href="/booking">
+<div>
+<div class="font-bold">Book New Service</div>
+<div class="text-xs text-white/70">Instant availability check</div>
+</div>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+<button class="flex items-center justify-between p-4 bg-white text-primary border border-primary/10 rounded-xl transition-transform active:scale-95 text-left group">
+<div>
+<div class="font-bold">Refer a Friend</div>
+<div class="text-xs text-zinc-500">Earn $50 credit for both</div>
+</div>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">redeem</span>
+</button>
+</div>
+</div>
+<!-- Loyalty / Membership Status -->
+<div class="bg-[#1C1B1B] text-white p-6 md:p-8 rounded-2xl relative overflow-hidden">
+<div class="absolute -top-12 -right-12 w-32 h-32 bg-emerald-500/20 rounded-full blur-3xl"></div>
+<div class="relative z-10">
+<div class="text-[10px] font-bold uppercase tracking-[0.2em] text-emerald-400 mb-2">Membership Status</div>
+<h4 class="text-xl md:text-2xl font-extrabold font-headline mb-4">Platinum Sanctuary</h4>
+<p class="text-sm text-zinc-400 mb-6 leading-relaxed">You're 550 points away from unlocking your next Complimentary Deep Clean.</p>
+<div class="w-full bg-zinc-800 h-1.5 rounded-full mb-6 overflow-hidden">
+<div class="bg-emerald-500 h-full w-[70%] rounded-full shadow-[0_0_15px_rgba(16,185,129,0.5)]"></div>
+</div>
+<a class="text-xs font-bold uppercase tracking-widest text-emerald-400 flex items-center gap-2" href="#">
+                            Explore Perks
+                            <span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Support Shortcut -->
+<div class="bg-emerald-50 p-6 rounded-2xl flex items-center gap-5">
+<div class="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined">headset_mic</span>
+</div>
+<div>
+<div class="font-bold text-primary text-sm md:text-base">Need assistance?</div>
+<div class="text-xs md:text-sm text-emerald-700">Your concierge is available 24/7 for adjustments.</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Component -->
+<footer class="lg:ml-64 bg-[#FCF9F8] dark:bg-[#1C1B1B] w-full py-12 px-6 md:px-8 lg:px-12 mt-20">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 items-center border-t-0">
+<div>
+<div class="font-manrope text-lg font-semibold text-[#005344] mb-2 uppercase">Mon Mon</div>
+<div class="font-inter text-xs uppercase tracking-widest text-[#1C1B1B]/40 dark:text-[#FCF9F8]/40">© 2024 Mon Mon Cleaning. The Curated Sanctuary.</div>
+</div>
+<div class="flex flex-wrap gap-x-6 gap-y-3 justify-start md:justify-end">
+<a class="font-inter text-xs uppercase tracking-widest text-[#1C1B1B]/40 dark:text-[#FCF9F8]/40 hover:text-[#005344] underline-offset-4 hover:underline transition-all" href="#">Privacy Policy</a>
+<a class="font-inter text-xs uppercase tracking-widest text-[#1C1B1B]/40 dark:text-[#FCF9F8]/40 hover:text-[#005344] underline-offset-4 hover:underline transition-all" href="#">Terms of Service</a>
+<a class="font-inter text-xs uppercase tracking-widest text-[#1C1B1B]/40 dark:text-[#FCF9F8]/40 hover:text-[#005344] underline-offset-4 hover:underline transition-all" href="#">Contact Us</a>
+<a class="font-inter text-xs uppercase tracking-widest text-[#1C1B1B]/40 dark:text-[#FCF9F8]/40 hover:text-[#005344] underline-offset-4 hover:underline transition-all" href="#">Careers</a>
+</div>
+</div>
+</footer>
+<script>
+        // Handle mobile sidebar clicks outside to close
+        document.addEventListener('mousedown', (e) => {
+            const sidebar = document.getElementById('side-nav');
+            if (window.innerWidth < 1024 && !sidebar.contains(e.target) && !e.target.closest('button')) {
+                sidebar.classList.add('-translate-x-full');
+            }
+        });
+    </script>
+</body></html>

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Bookings | Mon Mon</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-bright": "#fcf9f8",
+                    "on-error": "#ffffff",
+                    "on-background": "#1c1b1b",
+                    "surface": "#fcf9f8",
+                    "on-tertiary": "#ffffff",
+                    "outline-variant": "#bec9c4",
+                    "inverse-surface": "#313030",
+                    "tertiary-fixed": "#ffdad3",
+                    "tertiary-container": "#934c3c",
+                    "inverse-on-surface": "#f3f0ef",
+                    "secondary-fixed": "#c8eade",
+                    "primary-container": "#006d5b",
+                    "secondary": "#46645c",
+                    "on-tertiary-fixed-variant": "#743425",
+                    "on-secondary-fixed-variant": "#2e4c44",
+                    "tertiary-fixed-dim": "#ffb4a4",
+                    "on-primary": "#ffffff",
+                    "background": "#fcf9f8",
+                    "error": "#ba1a1a",
+                    "outline": "#6e7975",
+                    "secondary-container": "#c8eade",
+                    "on-error-container": "#93000a",
+                    "surface-container": "#f0eded",
+                    "secondary-fixed-dim": "#adcec3",
+                    "error-container": "#ffdad6",
+                    "inverse-primary": "#81d6c0",
+                    "surface-container-highest": "#e5e2e1",
+                    "on-secondary-fixed": "#01201a",
+                    "primary-fixed": "#9df3dc",
+                    "on-secondary-container": "#4c6a62",
+                    "surface-container-low": "#f6f3f2",
+                    "surface-variant": "#e5e2e1",
+                    "on-primary-fixed": "#00201a",
+                    "on-tertiary-fixed": "#3b0902",
+                    "on-primary-container": "#96ebd5",
+                    "on-tertiary-container": "#ffd1c7",
+                    "on-surface": "#1c1b1b",
+                    "surface-dim": "#dcd9d9",
+                    "surface-container-high": "#eae7e7",
+                    "on-primary-fixed-variant": "#005143",
+                    "primary": "#005344",
+                    "on-surface-variant": "#3e4945",
+                    "surface-tint": "#006b59",
+                    "on-secondary": "#ffffff",
+                    "tertiary": "#763527",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed-dim": "#81d6c0"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- Mobile Top Bar (Shared Component Context: TopNavBar) -->
+<header class="fixed top-0 w-full z-50 bg-[#FCF9F8]/70 backdrop-blur-md">
+<div class="flex justify-between items-center px-6 py-5">
+<h1 class="font-headline text-2xl font-bold text-[#005344] tracking-tighter">Mon Mon</h1>
+<div class="flex items-center gap-4">
+<button class="p-2 bg-surface-container-low rounded-full">
+<span class="material-symbols-outlined text-[#005344]">notifications</span>
+</button>
+<div class="w-10 h-10 rounded-full bg-primary-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="professional headshot of a woman with a friendly smile in high-key studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeJ5NQZvPT33EArSMbjo5yoga6gDxxw4dG8CJ5NVrJl_sdN43W6R-CcIj3A1Y-4ua_3lr9P-6Buh1tHCT8SKp4JdfTfVsxyztetMcmO8Upm_23_x3ryRdx5SOYDITeMyccUptqfD-jEdqnuKXA0tj_JP1UZzQJ2SotQrd6P_NVK8IcECm1TNxa8MJbnjj6b98ZTOgyuFSaIi-V_7zHlwxMjpFhfSiXQbY5dPMes3p3YRW3YCwsIGBYvMelTPbNnwZZ1c2fD_sg0Rg"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-24 pb-32 px-6 min-h-screen">
+<!-- Header & Search -->
+<section class="mb-8">
+<h2 class="font-headline text-3xl font-extrabold text-[#005344] mb-2 tracking-tight">My Bookings</h2>
+<p class="text-on-surface-variant text-sm mb-6">Manage your curated sanctuary visits.</p>
+<div class="flex flex-col gap-4">
+<!-- Search Bar -->
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-low rounded-xl border-none focus:ring-0 focus:border-b-2 focus:border-primary transition-all placeholder:text-outline-variant text-sm" placeholder="Search services..." type="text"/>
+</div>
+<!-- Filter Chips -->
+<div class="flex gap-2 overflow-x-auto hide-scrollbar pb-1">
+<button class="px-6 py-2 rounded-full bg-primary text-on-primary text-xs font-semibold whitespace-nowrap">All Bookings</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-highest text-on-surface-variant text-xs font-medium whitespace-nowrap hover:bg-surface-container-high transition-colors">Upcoming</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-highest text-on-surface-variant text-xs font-medium whitespace-nowrap hover:bg-surface-container-high transition-colors">Completed</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-highest text-on-surface-variant text-xs font-medium whitespace-nowrap hover:bg-surface-container-high transition-colors">Cancelled</button>
+</div>
+</div>
+</section>
+<!-- Bookings List -->
+<div class="space-y-6">
+<!-- Booking Card: Upcoming -->
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-[0_30px_60px_-5px_rgba(28,27,27,0.05)] relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-3">
+<span class="px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container text-[10px] font-bold uppercase tracking-wider">Upcoming</span>
+</div>
+<div class="flex items-start gap-4 mb-6">
+<div class="w-14 h-14 rounded-xl bg-primary-fixed-dim flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">colors_spark</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Deep Sanctuary Clean</h3>
+<p class="text-xs text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">calendar_today</span>
+                            Oct 24, 2024 • 09:00 AM
+                        </p>
+</div>
+</div>
+<div class="space-y-3 mb-6">
+<div class="flex justify-between items-center text-sm">
+<span class="text-on-surface-variant">Service Professional</span>
+<span class="font-semibold text-primary">Elena Rodriguez</span>
+</div>
+<div class="flex justify-between items-center text-sm">
+<span class="text-on-surface-variant">Estimated Duration</span>
+<span class="font-semibold">4.5 Hours</span>
+</div>
+</div>
+<div class="flex gap-3">
+<button class="flex-1 py-3 bg-surface-container-high text-primary font-bold text-xs rounded-xl hover:bg-surface-container-highest transition-all">Reschedule</button>
+<button class="flex-1 py-3 bg-gradient-to-r from-primary to-primary-container text-white font-bold text-xs rounded-xl shadow-lg shadow-primary/10">View Details</button>
+</div>
+</div>
+<!-- Booking Card: Completed -->
+<div class="bg-surface-container-low rounded-xl p-5 opacity-90 border border-outline-variant/10">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-outline">check_circle</span>
+</div>
+<div>
+<h3 class="font-headline font-semibold text-md text-on-surface">Standard Refresh</h3>
+<p class="text-[10px] text-outline uppercase tracking-widest font-bold">Completed Oct 12</p>
+</div>
+</div>
+<span class="text-sm font-bold text-on-surface">$120.00</span>
+</div>
+<button class="w-full py-2 text-primary font-bold text-xs flex items-center justify-center gap-2">
+                    Rebook Service <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+<!-- Empty State Section (Instructional requirement) -->
+<div class="py-12 flex flex-col items-center text-center px-4">
+<div class="w-20 h-20 bg-surface-container-low rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-outline-variant text-4xl">calendar_month</span>
+</div>
+<h4 class="font-headline text-xl font-bold text-on-surface mb-2">No more bookings?</h4>
+<p class="text-on-surface-variant text-sm max-w-[240px] mb-8">Your Mon Mon sanctuary is just a few taps away. Let us restore the calm.</p>
+<button class="px-8 py-4 bg-gradient-to-r from-primary to-primary-container text-white font-bold text-sm rounded-xl">
+                    Book New Service
+                </button>
+</div>
+</div>
+</main>
+<!-- Mobile Bottom Navigation (Shared Component Context: SideNavBar/BottomNav Pivot) -->
+<nav class="fixed bottom-0 w-full bg-[#FCF9F8]/70 backdrop-blur-lg z-50 md:hidden">
+<div class="flex justify-around items-end pb-8 pt-4 px-2">
+<!-- Dashboard -->
+<button class="flex flex-col items-center gap-1 text-[#1C1B1B]/70">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label text-[10px] font-medium">Dashboard</span>
+</button>
+<!-- My Bookings (Active State Logic) -->
+<button class="flex flex-col items-center gap-1 text-[#005344] font-bold">
+<div class="relative flex flex-col items-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">calendar_today</span>
+<span class="font-label text-[10px]">My Bookings</span>
+<div class="absolute -bottom-2 w-1 h-1 bg-[#005344] rounded-full"></div>
+</div>
+</button>
+<!-- Book New (FAB Intent) -->
+<button class="flex flex-col items-center -translate-y-4">
+<div class="w-14 h-14 bg-gradient-to-br from-primary to-primary-container rounded-full flex items-center justify-center shadow-xl shadow-primary/20 text-white">
+<span class="material-symbols-outlined text-3xl">add</span>
+</div>
+</button>
+<!-- Services -->
+<button class="flex flex-col items-center gap-1 text-[#1C1B1B]/70">
+<span class="material-symbols-outlined">clean_hands</span>
+<span class="font-label text-[10px] font-medium">Services</span>
+</button>
+<!-- Settings -->
+<button class="flex flex-col items-center gap-1 text-[#1C1B1B]/70">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label text-[10px] font-medium">Settings</span>
+</button>
+</div>
+</nav>
+<!-- Visual Polish: Subtle Background Gradients -->
+<div class="fixed top-0 left-0 w-full h-full -z-10 pointer-events-none opacity-40">
+<div class="absolute top-[-10%] right-[-10%] w-[60%] h-[40%] bg-primary-fixed-dim blur-[120px] rounded-full"></div>
+<div class="absolute bottom-[-10%] left-[-10%] w-[50%] h-[30%] bg-secondary-fixed blur-[100px] rounded-full"></div>
+</div>
+</body></html>

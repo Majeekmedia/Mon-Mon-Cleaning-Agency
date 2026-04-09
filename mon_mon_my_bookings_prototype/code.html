@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "surface-dim": "#dcd9d9",
+                        "surface-bright": "#fcf9f8",
+                        "tertiary": "#763527",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-container": "#4c6a62",
+                        "inverse-surface": "#313030",
+                        "surface-container": "#f0eded",
+                        "secondary": "#46645c",
+                        "primary": "#005344",
+                        "outline-variant": "#bec9c4",
+                        "secondary-fixed": "#c8eade",
+                        "secondary-fixed-dim": "#adcec3",
+                        "on-primary-fixed": "#00201a",
+                        "on-background": "#1c1b1b",
+                        "surface-tint": "#006b59",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#81d6c0",
+                        "tertiary-container": "#934c3c",
+                        "background": "#fcf9f8",
+                        "outline": "#6e7975",
+                        "primary-container": "#006d5b",
+                        "tertiary-fixed": "#ffdad3",
+                        "on-surface": "#1c1b1b",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb4a4",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-tertiary-fixed": "#3b0902",
+                        "on-secondary-fixed": "#01201a",
+                        "surface": "#fcf9f8",
+                        "surface-container-low": "#f6f3f2",
+                        "surface-container-high": "#eae7e7",
+                        "secondary-container": "#c8eade",
+                        "on-tertiary-fixed-variant": "#743425",
+                        "inverse-on-surface": "#f3f0ef",
+                        "on-primary-container": "#96ebd5",
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#ffd1c7",
+                        "on-primary-fixed-variant": "#005143",
+                        "on-primary": "#ffffff",
+                        "on-surface-variant": "#3e4945",
+                        "surface-variant": "#e5e2e1",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#9df3dc",
+                        "inverse-primary": "#81d6c0",
+                        "on-secondary-fixed-variant": "#2e4c44"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+    </style>
+</head>
+<body class="bg-[#FCF9F8] dark:bg-[#1C1B1B] font-body text-on-surface">
+<!-- SideNavBar Component -->
+<aside class="fixed left-0 top-0 h-screen w-64 bg-[#FCF9F8] dark:bg-[#1C1B1B] border-none flex flex-col py-6 space-y-4 z-40 hidden md:flex font-inter text-sm">
+<div class="px-6 py-2">
+<div class="font-manrope font-bold text-[#005344] text-xl">Mon Mon</div>
+</div>
+<div class="px-6 mb-2">
+<div class="flex items-center gap-3">
+<img alt="User Profile" class="w-10 h-10 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqMO-f89_PL_AEtOF8q3vEgPKel0bt-9pDqEhrl8jV8VJb0PrI2l-NFIT5NVfE1epcDdneo_knZWxVya9nVuXXu3hkmBNiRxthoV6t3kl92DErcyWFlHmQDNcLlQd5NFgPp0-c4MEpuQ79h7EOdcWDXThevh1yNpcnd9TTc45uKBlHx3gOY3WfEc2Z5jbaLj3E-H17KUilIicjfCslDVAnth5IOxgzjiPwh9LJc8KVcLj3pK76ev2IDTTc_yBgFHy4GLcLElSIjzE"/>
+<div>
+<p class="text-[#005344] font-bold">Welcome back</p>
+<p class="text-[#1C1B1B]/70 dark:text-[#FCF9F8]/70 text-xs">Your Mon Mon Space Awaits</p>
+</div>
+</div>
+</div>
+<nav class="flex-1">
+<a class="text-[#1C1B1B]/70 dark:text-[#FCF9F8]/70 px-6 py-3 flex items-center gap-3 hover:bg-[#006D5B]/10 transition-all focus:ring-2 focus:ring-[#006D5B]" href="dashboard.html">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+            Dashboard
+        </a>
+<a class="text-[#005344] font-bold border-r-2 border-[#005344] bg-[#006D5B]/5 px-6 py-3 flex items-center gap-3 hover:bg-[#006D5B]/10 transition-all focus:ring-2 focus:ring-[#006D5B]" href="my-bookings.html">
+<span class="material-symbols-outlined" data-icon="calendar_today" style="font-variation-settings: 'FILL' 1;">calendar_today</span>
+            My Bookings
+        </a>
+<a class="text-[#1C1B1B]/70 dark:text-[#FCF9F8]/70 px-6 py-3 flex items-center gap-3 hover:bg-[#006D5B]/10 transition-all focus:ring-2 focus:ring-[#006D5B]" href="settings.html">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+            Settings
+        </a>
+</nav>
+<div class="px-6 mt-auto">
+<button class="w-full bg-[#005344] text-white rounded-xl py-3 text-sm font-bold shadow-xl shadow-[#005344]/10 transition-transform active:scale-95 mb-4">
+            Book New Service
+        </button>
+<a class="text-[#1C1B1B]/70 dark:text-[#FCF9F8]/70 px-2 py-3 flex items-center gap-3 hover:bg-[#006D5B]/10 transition-all rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+            Logout
+        </a>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="md:ml-64 min-h-screen">
+<!-- Header Section -->
+<header class="pt-12 px-6 md:px-12 pb-8">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+<div>
+<span class="text-xs font-bold tracking-[0.2em] text-[#006D5B]/60 uppercase mb-2 block">Management</span>
+<h1 class="text-4xl md:text-5xl font-headline font-extrabold text-primary tracking-tight">My Bookings</h1>
+</div>
+<!-- Tab Navigation -->
+<div class="inline-flex bg-surface-container-low p-1.5 rounded-full self-start lg:self-auto">
+<button class="px-6 py-2.5 rounded-full bg-primary text-white text-sm font-semibold transition-all">Upcoming</button>
+<button class="px-6 py-2.5 rounded-full text-on-surface-variant hover:text-primary text-sm font-medium transition-all">Past</button>
+<button class="px-6 py-2.5 rounded-full text-on-surface-variant hover:text-primary text-sm font-medium transition-all">Cancelled</button>
+</div>
+</div>
+</header>
+<section class="px-6 md:px-12 py-6">
+<!-- Bento Grid of Bookings -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-8">
+<!-- Main Booking Card (Hero Style) -->
+<div class="xl:col-span-8 group">
+<div class="bg-surface-container-lowest rounded-[2rem] overflow-hidden shadow-2xl shadow-black/[0.03] transition-all hover:shadow-black/[0.06] flex flex-col md:flex-row h-full">
+<div class="md:w-1/3 relative min-h-[200px] md:h-auto">
+<img alt="Service Context" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5nxVisGHQoMN-AqK7xaPRjtGFOaYmahxl557liWRUllf2-FJe7GzhBMTvOJsPTW2QwYGE97lfEW8zrigfu65hMgSp0lbEpkhqIiOXQNOCgktYWxLKwwAXLqfFqfGMtzVUDNfVajh5jFGiNFrVHn7Fgo7EmtKfgm0NxZjDnbFKy-MMBvQmoNtSm__tEVawyYhAanBt0-Yt474OPGEghQIoDLoZmhOE1guSF0w2Eq2uYEcdFNjyykcQadKQL5wBjcLFFzra4VXfGWs"/>
+<div class="absolute inset-0 bg-emerald-900/10 mix-blend-multiply"></div>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-[10px] font-bold tracking-widest uppercase text-emerald-900">Next Appointment</div>
+</div>
+<div class="md:w-2/3 p-6 md:p-8 flex flex-col justify-between">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="text-2xl font-headline font-bold text-[#005344] mb-1">Deep Editorial Restoration</h3>
+<p class="text-on-surface-variant text-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="event">event</span>
+                                    Tuesday, Oct 24 • 09:00 AM
+                                </p>
+</div>
+<span class="bg-emerald-50 text-emerald-800 text-[11px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Confirmed</span>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-6 mb-8">
+<div>
+<p class="text-[10px] uppercase tracking-widest text-zinc-400 font-bold mb-1">Professional</p>
+<div class="flex items-center gap-2">
+<img alt="Pro" class="w-6 h-6 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAY9PExsjHfCol7E_Gf65x9rkpm9krrwnxNfg4IFMZ8Mb9HobpGBlcpSqchhe_Q7N2oh_cjxeXLNdJbiEGHrar9B_SIpC7_fkmowr-8LSDVuAWxXTKwZzKSrywff29nalVG6KrpS44uDMKafow2SJ6HJE6-5dlOzzqnfrFC2uu0HnyVLoWMxuJikn8aCJWfOISe6yH85L15ub1Izk6_ItTKlk4nfBOiGOqZOfqksXpSzjxJLSZ7StXu3-Nv1HTpYvazQbqGAZSJx6I"/>
+<p class="text-sm font-semibold text-[#005344]">Elena M.</p>
+</div>
+</div>
+<div>
+<p class="text-[10px] uppercase tracking-widest text-zinc-400 font-bold mb-1">Total</p>
+<p class="text-sm font-bold text-[#005344]">$185.00</p>
+</div>
+<div class="hidden sm:block">
+<p class="text-[10px] uppercase tracking-widest text-zinc-400 font-bold mb-1">Duration</p>
+<p class="text-sm font-semibold text-[#005344]">4.5 Hours</p>
+</div>
+</div>
+<div class="flex flex-wrap gap-3">
+<button class="px-6 py-2.5 bg-primary text-white text-xs font-bold rounded-xl transition-all hover:opacity-90 active:scale-95">View Details</button>
+<button class="px-6 py-2.5 bg-surface-container-high text-primary text-xs font-bold rounded-xl transition-all hover:bg-surface-container-highest">Reschedule</button>
+<button class="px-4 py-2.5 text-zinc-400 hover:text-error text-xs font-bold transition-colors">Cancel</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Secondary Booking Card -->
+<div class="xl:col-span-4 group">
+<div class="bg-surface-container-low rounded-[2rem] p-8 h-full flex flex-col justify-between border border-transparent hover:border-emerald-900/5 transition-all">
+<div>
+<div class="flex justify-between items-start mb-6">
+<div class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center text-[#005344]">
+<span class="material-symbols-outlined" data-icon="cleaning_services">cleaning_services</span>
+</div>
+<span class="bg-secondary-container text-on-secondary-container text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">In Progress</span>
+</div>
+<h3 class="text-lg font-headline font-bold text-[#005344] mb-1">Standard Maintenance</h3>
+<p class="text-on-surface-variant text-xs flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-xs" data-icon="schedule">schedule</span>
+                            Today, 1:30 PM
+                        </p>
+<div class="flex items-center gap-3 mb-6 pt-4 border-t border-zinc-200/50">
+<img alt="Pro" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlJknoJNMptuNh-WdTYdi3E11ZzbfWpTIQjPqBAov6o7ooz74JpUc30-hpgpafKLdnPFCEwAl_KIz3DulZ5Guo4OGvTvAJLMdjQOa3qbp-KHYFiyuWC0kJvSdR50XmD-89U8WOHybKLFyYorihEdoKVhUAnvb3dYsdCLWCv5ETzcZIorSFhn91G8aSnlcVBdA7EMbWO-ekFq9fm-7UIYuiSD_ag56AAVlnV-34bJ84TO1PjykAdPysCWyjNcOSvSstpZ3ITXIIKeU"/>
+<div>
+<p class="text-xs font-bold text-[#005344]">Marcus T.</p>
+<p class="text-[10px] text-zinc-400">Restoration Expert</p>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-lg font-bold text-[#005344]">$89.00</span>
+<button class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-[#005344] hover:bg-[#005344] hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Smaller Info/Status Cards -->
+<div class="xl:col-span-12">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Pending Status Item -->
+<div class="bg-surface-container-lowest rounded-2xl p-6 flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-zinc-100 flex items-center justify-center text-zinc-400">
+<span class="material-symbols-outlined" data-icon="pending">pending</span>
+</div>
+<div>
+<p class="text-sm font-bold text-[#005344]">Kitchen Sanitization</p>
+<p class="text-xs text-zinc-500">Oct 28 • $65.00</p>
+</div>
+</div>
+<span class="text-[10px] font-bold text-zinc-400 uppercase tracking-widest">Pending</span>
+</div>
+<!-- Mini Empty State / Promo -->
+<div class="md:col-span-2 bg-[#005344] rounded-2xl p-6 flex flex-col sm:flex-row items-center justify-between text-white overflow-hidden relative">
+<div class="relative z-10">
+<h4 class="font-headline font-bold text-lg leading-tight mb-1">Gift a Mon Mon Experience</h4>
+<p class="text-emerald-100/70 text-xs">Share the luxury of time with a digital voucher.</p>
+</div>
+<button class="relative z-10 mt-4 sm:mt-0 px-6 py-2.5 bg-emerald-800 text-white border border-emerald-700/50 text-xs font-bold rounded-xl hover:bg-emerald-700 transition-all">
+                            Purchase Gift
+                        </button>
+<div class="absolute right-0 top-0 w-32 h-32 bg-emerald-800/20 rounded-full -mr-16 -mt-16 blur-3xl"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Empty State Section -->
+<section class="px-6 md:px-12 py-20 mt-12 border-t border-zinc-200/15">
+<div class="max-w-xl mx-auto text-center">
+<div class="w-24 h-24 bg-surface-container-low rounded-full flex items-center justify-center mx-auto mb-8">
+<span class="material-symbols-outlined text-4xl text-emerald-900/30" data-icon="auto_clean">cleaning</span>
+</div>
+<h2 class="text-2xl font-headline font-bold text-[#005344] mb-3">No bookings yet?</h2>
+<p class="text-on-surface-variant mb-8 text-sm leading-relaxed">Start your journey toward a curated sanctuary today. Explore our signature cleaning collections designed for Mon Mon living.</p>
+<button class="inline-flex items-center gap-3 px-8 py-4 bg-primary text-white font-headline font-bold rounded-full transition-transform active:scale-95 shadow-xl shadow-emerald-900/20">
+                Book Your First Clean
+                <span class="material-symbols-outlined text-lg" data-icon="arrow_right_alt">arrow_right_alt</span>
+</button>
+</div>
+</section>
+<!-- Footer Component -->
+<footer class="w-full py-12 px-8 bg-[#FCF9F8] dark:bg-[#1C1B1B]">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 items-center border-t-0">
+<div>
+<div class="font-manrope text-lg font-semibold text-[#005344] mb-2">Mon Mon</div>
+<p class="font-inter text-xs uppercase tracking-widest text-[#1C1B1B]/40 dark:text-[#FCF9F8]/40">© 2024 Mon Mon Cleaning. The Mon Mon Sanctuary.</p>
+</div>
+<div class="flex flex-wrap justify-start md:justify-end gap-6">
+<a class="font-inter text-xs uppercase tracking-widest text-[#1C1B1B]/40 dark:text-[#FCF9F8]/40 hover:text-[#005344] underline-offset-4 hover:underline transition-all" href="#">Privacy Policy</a>
+<a class="font-inter text-xs uppercase tracking-widest text-[#1C1B1B]/40 dark:text-[#FCF9F8]/40 hover:text-[#005344] underline-offset-4 hover:underline transition-all" href="#">Terms of Service</a>
+<a class="font-inter text-xs uppercase tracking-widest text-[#1C1B1B]/40 dark:text-[#FCF9F8]/40 hover:text-[#005344] underline-offset-4 hover:underline transition-all" href="#">Contact Us</a>
+<a class="font-inter text-xs uppercase tracking-widest text-[#1C1B1B]/40 dark:text-[#FCF9F8]/40 hover:text-[#005344] underline-offset-4 hover:underline transition-all" href="#">Careers</a>
+</div>
+</div>
+</footer>
+</main>
+<!-- Mobile Navigation (Responsive Pivot) -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 bg-white/70 backdrop-blur-xl z-50 px-6 py-4 flex justify-between items-center border-t border-zinc-200/20">
+<button class="flex flex-col items-center gap-1 text-zinc-400">
+<span class="material-symbols-outlined text-xl" data-icon="dashboard">dashboard</span>
+<span class="text-[9px] font-bold uppercase tracking-tighter">Home</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-[#005344]">
+<span class="material-symbols-outlined text-xl" data-icon="calendar_today" style="font-variation-settings: 'FILL' 1;">calendar_today</span>
+<span class="text-[9px] font-bold uppercase tracking-tighter">Bookings</span>
+</button>
+<div class="relative -top-8">
+<button class="w-14 h-14 bg-primary text-white rounded-full shadow-2xl shadow-emerald-900/40 flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl" data-icon="add">add</span>
+</button>
+</div>
+<button class="flex flex-col items-center gap-1 text-zinc-400">
+<span class="material-symbols-outlined text-xl" data-icon="auto_awesome">auto_awesome</span>
+<span class="text-[9px] font-bold uppercase tracking-tighter">Plans</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-zinc-400">
+<span class="material-symbols-outlined text-xl" data-icon="person">person</span>
+<span class="text-[9px] font-bold uppercase tracking-tighter">Profile</span>
+</button>
+</nav>
+</body></html>

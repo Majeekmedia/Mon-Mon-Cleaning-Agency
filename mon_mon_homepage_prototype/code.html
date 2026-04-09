@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mon Mon | Professional Cleaning Reimagined</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "surface-dim": "#dcd9d9",
+                        "surface-bright": "#fcf9f8",
+                        "tertiary": "#763527",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-container": "#4c6a62",
+                        "inverse-surface": "#313030",
+                        "surface-container": "#f0eded",
+                        "secondary": "#46645c",
+                        "primary": "#005344",
+                        "outline-variant": "#bec9c4",
+                        "secondary-fixed": "#c8eade",
+                        "secondary-fixed-dim": "#adcec3",
+                        "on-primary-fixed": "#00201a",
+                        "on-background": "#1c1b1b",
+                        "surface-tint": "#006b59",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#81d6c0",
+                        "tertiary-container": "#934c3c",
+                        "background": "#fcf9f8",
+                        "outline": "#6e7975",
+                        "primary-container": "#006d5b",
+                        "tertiary-fixed": "#ffdad3",
+                        "on-surface": "#1c1b1b",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb4a4",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-tertiary-fixed": "#3b0902",
+                        "on-secondary-fixed": "#01201a",
+                        "surface": "#fcf9f8",
+                        "surface-container-low": "#f6f3f2",
+                        "surface-container-high": "#eae7e7",
+                        "secondary-container": "#c8eade",
+                        "on-tertiary-fixed-variant": "#743425",
+                        "inverse-on-surface": "#f3f0ef",
+                        "on-primary-container": "#96ebd5",
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#ffd1c7",
+                        "on-primary-fixed-variant": "#005143",
+                        "on-primary": "#ffffff",
+                        "on-surface-variant": "#3e4945",
+                        "surface-variant": "#e5e2e1",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#9df3dc",
+                        "inverse-primary": "#81d6c0",
+                        "on-secondary-fixed-variant": "#2e4c44"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"],
+                        "manrope": ["Manrope"],
+                        "inter": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-shift-surface-container-low { background-color: #f6f3f2; }
+        .ghost-border-15 { border: 1px solid rgba(110, 121, 117, 0.15); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed-dim selection:text-primary">
+<!-- Top Announcement Bar -->
+<div class="bg-primary text-on-primary py-2.5 px-4 text-center text-xs font-medium tracking-widest uppercase">
+        Limited Offer: Get 20% off your first deep clean. Use code CLEAN20.
+    </div>
+<!-- TopNavBar (Shared Component Override) -->
+<nav class="fixed top-0 w-full z-50 bg-[#FCF9F8]/70 dark:bg-[#1C1B1B]/70 backdrop-blur-md">
+<div class="flex justify-between items-center px-4 md:px-8 py-4 max-w-7xl mx-auto">
+<div class="font-manrope text-2xl font-bold text-[#005344] dark:text-[#006D5B] tracking-tighter">Mon Mon</div>
+<!-- Desktop Navigation -->
+<div class="hidden md:flex items-center gap-6 lg:gap-8 font-manrope text-sm font-medium tracking-wide">
+<a class="text-[#005344] dark:text-[#006D5B] after:block after:w-1 after:h-1 after:bg-[#005344] after:rounded-full after:mx-auto" href="#">Homepage</a>
+<a class="text-[#1C1B1B]/60 dark:text-[#FCF9F8]/60 hover:text-[#005344] transition-colors duration-300" href="#services">Services</a>
+<a class="text-[#1C1B1B]/60 dark:text-[#FCF9F8]/60 hover:text-[#005344] transition-colors duration-300" href="#booking">Booking</a>
+<a class="text-[#1C1B1B]/60 dark:text-[#FCF9F8]/60 hover:text-[#005344] transition-colors duration-300" href="#dashboard">Dashboard</a>
+<a class="text-[#1C1B1B]/60 dark:text-[#FCF9F8]/60 hover:text-[#005344] transition-colors duration-300" href="#my-bookings">My Bookings</a>
+</div>
+<div class="flex items-center gap-3 md:gap-6">
+<button class="hidden sm:block text-sm font-medium text-[#005344] dark:text-[#006D5B] hover:opacity-80 transition-all duration-300 active:scale-95">Sign In</button>
+<button class="bg-[#005344] text-white px-5 md:px-6 py-2.5 rounded-full text-xs md:text-sm font-semibold hover:opacity-90 transition-all duration-300 active:scale-95">Get Started</button>
+<!-- Mobile Menu Trigger -->
+<button class="md:hidden text-[#005344]" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Navigation Menu -->
+<div class="hidden md:hidden bg-surface border-t border-outline-variant/30 px-6 py-4 flex flex-col gap-4 font-manrope text-sm font-medium shadow-xl" id="mobile-menu">
+<a class="text-[#005344]" href="#">Homepage</a>
+<a class="text-[#1C1B1B]/60" href="#services">Services</a>
+<a class="text-[#1C1B1B]/60" href="#booking">Booking</a>
+<a class="text-[#1C1B1B]/60" href="#dashboard">Dashboard</a>
+<a class="text-[#1C1B1B]/60" href="#my-bookings">My Bookings</a>
+<hr class="border-outline-variant/30"/>
+<button class="text-left text-[#005344]">Sign In</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative pt-32 md:pt-44 pb-20 md:pb-32 overflow-hidden">
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+<div class="lg:col-span-7">
+<h1 class="text-5xl md:text-7xl font-headline font-extrabold text-primary leading-tight mb-8">
+                    Elegance in <br/><span class="text-primary-container italic">Every Detail.</span>
+</h1>
+<p class="text-lg md:text-xl text-on-surface-variant max-w-xl mb-12 leading-relaxed">
+                    Professional cleaning reimagined as a curated sanctuary service. We bring editorial precision to your home care, ensuring every corner reflects your standards of excellence.
+                </p>
+<div class="flex flex-col sm:flex-row flex-wrap gap-4" id="booking">
+<button class="bg-primary text-on-primary px-8 md:px-10 py-4 md:py-5 rounded-xl font-semibold text-lg shadow-xl shadow-primary/10 hover:translate-y-[-2px] transition-all duration-300">Book a Service</button>
+<button class="bg-surface-container-high text-primary px-8 md:px-10 py-4 md:py-5 rounded-xl font-semibold text-lg hover:bg-surface-container transition-all duration-300">View Pricing</button>
+</div>
+<!-- Trust Stats -->
+<div class="mt-12 md:mt-16 flex flex-wrap items-center gap-8 md:gap-12">
+<div>
+<div class="text-2xl md:text-3xl font-bold text-primary mb-1">5000+</div>
+<div class="text-[10px] md:text-xs uppercase tracking-widest text-outline font-semibold">Homes Cleaned</div>
+</div>
+<div class="hidden sm:block w-px h-10 bg-outline-variant/30"></div>
+<div>
+<div class="flex items-center gap-1 text-2xl md:text-3xl font-bold text-primary mb-1">
+                            4.9/5
+                            <span class="material-symbols-outlined text-amber-500 text-xl md:text-2xl" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div class="text-[10px] md:text-xs uppercase tracking-widest text-outline font-semibold">Client Rating</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="aspect-[4/5] rounded-[2rem] overflow-hidden shadow-2xl relative z-10">
+<img alt="Minimalist Luxury Living Room" class="w-full h-full object-cover" data-alt="ultra-minimalist luxury living room with beige linen sofa, large windows, soft morning light, and polished concrete floors in a high-end estate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3ZgYR1uBSs0Nw-XLz0S92bNHaJDFAmciOT6GTEqkEtOZH0eHlr4YHNXdag1pzBLTorL03HxWGZDKzeBsxlruutZRfotJkE39_Ly5QCfI6fH2dCrQpoGqgahBYrQ35HLYtHkgmkN8rcrLyoZ9Ri__X-yE3AzSKFh0kJU1OamTnVUOgD42kRe4Ur-aJrpFuYVLQnBbJHplBoLuK0g_LsemGs1N1S-wR-CwkQiPhDPS4at5ieSjodUJ-VRvNTw7FNTRVRZOcBgWVnrw"/>
+</div>
+<!-- Decorative element -->
+<div class="absolute -bottom-6 -left-6 w-32 md:w-48 h-32 md:h-48 bg-primary-fixed-dim rounded-3xl -z-0 opacity-40 blur-2xl"></div>
+</div>
+</div>
+</header>
+<!-- Services Section -->
+<section class="py-20 md:py-32 bg-surface-container-low" id="services">
+<div class="max-w-7xl mx-auto px-6">
+<div class="mb-16 md:mb-20 text-center max-w-2xl mx-auto">
+<h2 class="text-3xl md:text-4xl font-headline font-bold text-primary mb-6">Our Curated Services</h2>
+<p class="text-on-surface-variant text-sm md:text-base">Tailored cleaning solutions designed for the discerning homeowner, from daily maintenance to deep restorative care.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8">
+<!-- Residential -->
+<div class="md:col-span-8 bg-surface-container-lowest p-6 md:p-10 rounded-xl group hover:shadow-2xl hover:shadow-black/5 transition-all duration-500 flex flex-col justify-between overflow-hidden relative min-h-[300px]">
+<div class="relative z-10">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined">home</span>
+</div>
+<h3 class="text-2xl font-headline font-bold text-primary mb-4">Residential Cleaning</h3>
+<p class="text-on-surface-variant max-w-sm mb-8 text-sm md:text-base">Comprehensive routine care for your sanctuary. We handle the chores while you focus on living.</p>
+<button class="text-primary font-semibold flex items-center gap-2 group-hover:gap-4 transition-all text-sm md:text-base">Explore Service <span class="material-symbols-outlined">arrow_forward</span></button>
+</div>
+<img class="absolute right-0 bottom-0 w-1/2 h-full object-cover opacity-10 group-hover:opacity-30 transition-opacity hidden sm:block" data-alt="neatly organized white bathroom vanity with minimalist decor and fresh towels, sunlight hitting marble surfaces" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAS77O3mWhKobsnHE2MTeu7kA6zDiqzGEb4PcHsD30EvsJwpkzLoEKMIkTGPK1dMaVuaQT7NlufaxFwFzZsWDLBwvB9N4KxgaIl1pL9ZQTyAmlWR8qL6Cpjk7rvWxGjrc5Ny0JFryE-535d0tq9rx1uh_GuMD4ZFYpiIpmsZot3ohwgkHS_1q6ri7P0LDhKH3xPnUw4rNn-Y5p6iVYdPjqRzI17Qj5aL1MNM5iPluwRD7UCzZw0MPc-lh1KxaPY2XvFN4DPzc9M39w"/>
+</div>
+<!-- Office -->
+<div class="md:col-span-4 bg-primary text-on-primary p-6 md:p-10 rounded-xl flex flex-col justify-between min-h-[300px]">
+<div>
+<div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined">business_center</span>
+</div>
+<h3 class="text-2xl font-headline font-bold mb-4">Executive Office</h3>
+<p class="opacity-80 mb-8 text-sm md:text-base">Maintain a workspace that inspires productivity and reflects your brand's professionalism.</p>
+</div>
+<button class="bg-white text-primary py-3 rounded-lg font-bold text-sm">Inquire Now</button>
+</div>
+<!-- Deep Cleaning -->
+<div class="md:col-span-4 bg-secondary-container p-6 md:p-10 rounded-xl flex flex-col justify-between min-h-[300px]">
+<div>
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined">cleaning_services</span>
+</div>
+<h3 class="text-2xl font-headline font-bold text-primary mb-4">Deep Restorative</h3>
+<p class="text-on-secondary-fixed-variant mb-8 text-sm md:text-base">A bottom-to-top intensive session to restore your home to its pristine original state.</p>
+</div>
+<button class="border border-primary/20 text-primary py-3 rounded-lg font-bold text-sm">Book Deep Clean</button>
+</div>
+<!-- Speciality -->
+<div class="md:col-span-8 bg-surface-container-lowest p-6 md:p-10 rounded-xl flex flex-col md:flex-row gap-8 items-center overflow-hidden">
+<div class="flex-1">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined">dry_cleaning</span>
+</div>
+<h3 class="text-2xl font-headline font-bold text-primary mb-4">Speciality Fabric Care</h3>
+<p class="text-on-surface-variant mb-8 text-sm md:text-base">Professional steam cleaning and stain removal for sofas, rugs, and delicate drapery.</p>
+<button class="text-primary font-semibold flex items-center gap-2 text-sm md:text-base">View Pricing Details</button>
+</div>
+<div class="flex-1 w-full h-48 md:h-full">
+<img class="w-full h-full object-cover rounded-xl" data-alt="close up of a high-end grey fabric sofa being cleaned with professional steam tool, water vapor visible in light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwWWJvv9BKxEaiFbrEPyneSt9MRwi5l-j3A2kHledgKc2whCWgMugrgx0hrPhyJwcm5VVPm9gaBpiq3koj3JIZU_xF5-ZXqxas1WPrRE8ot6da-XNRKf4KBoOmy1zLpxCxH1BOEVX78rcn23b4WR4icmQ4aGKSnskZCVURdoZF3eeMICslQ2bt_3t7Zqpo2JzM9zfg4RO3AemM0zqTsaC9_c_AF7eij24LO9gJHOM86Dm4G1AF7JlXmerAxGI4sxVdeRjhq-mfIEA"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Us Section -->
+<section class="py-20 md:py-32">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-16">
+<div class="space-y-6">
+<span class="material-symbols-outlined text-primary text-5xl" style="font-variation-settings: 'wght' 300;">verified_user</span>
+<h4 class="text-xl font-headline font-bold text-primary">Trained Professionals</h4>
+<p class="text-on-surface-variant leading-relaxed text-sm md:text-base">Our specialists undergo rigorous vetting and editorial cleaning training to ensure consistent excellence in every home.</p>
+</div>
+<div class="space-y-6">
+<span class="material-symbols-outlined text-primary text-5xl" style="font-variation-settings: 'wght' 300;">eco</span>
+<h4 class="text-xl font-headline font-bold text-primary">Eco-friendly Luxury</h4>
+<p class="text-on-surface-variant leading-relaxed text-sm md:text-base">We use exclusive, non-toxic products that are as gentle on your family as they are effective on surfaces.</p>
+</div>
+<div class="space-y-6">
+<span class="material-symbols-outlined text-primary text-5xl" style="font-variation-settings: 'wght' 300;">workspace_premium</span>
+<h4 class="text-xl font-headline font-bold text-primary">Satisfaction Guarantee</h4>
+<p class="text-on-surface-variant leading-relaxed text-sm md:text-base">If you are not delighted with any aspect of our service, we return within 24 hours to perfect the work.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Process Section -->
+<section class="py-20 md:py-32 bg-primary-container text-on-primary-container">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+<div class="lg:col-span-4">
+<h2 class="text-3xl md:text-4xl font-headline font-bold mb-6">Seamlessly Simple.</h2>
+<p class="opacity-80 text-lg">Booking your sanctuary maintenance should be as peaceful as the result itself.</p>
+</div>
+<div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+<div class="bg-white/5 backdrop-blur-sm p-8 rounded-xl border border-white/10">
+<div class="text-5xl md:text-6xl font-headline font-black text-white/10 mb-4">01</div>
+<h5 class="text-xl font-bold mb-2">Choose Service</h5>
+<p class="text-sm opacity-70">Select the curated package that fits your space and needs.</p>
+</div>
+<div class="bg-white/5 backdrop-blur-sm p-8 rounded-xl border border-white/10">
+<div class="text-5xl md:text-6xl font-headline font-black text-white/10 mb-4">02</div>
+<h5 class="text-xl font-bold mb-2">Pick a Time</h5>
+<p class="text-sm opacity-70">Our flexible scheduling works around your lifestyle perfectly.</p>
+</div>
+<div class="bg-white/5 backdrop-blur-sm p-8 rounded-xl border border-white/10">
+<div class="text-5xl md:text-6xl font-headline font-black text-white/10 mb-4">03</div>
+<h5 class="text-xl font-bold mb-2">Enjoy Your Space</h5>
+<p class="text-sm opacity-70">Step into a fresh, pristine environment restored to perfection.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Visual Proof / Before After -->
+<section class="py-20 md:py-32">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 md:mb-16 gap-8">
+<div class="max-w-xl">
+<h2 class="text-3xl md:text-4xl font-headline font-bold text-primary mb-6">The Restoration.</h2>
+<p class="text-on-surface-variant text-sm md:text-base">Real results from our signature deep cleaning service. We don't just clean; we restore clarity to every corner.</p>
+</div>
+<div class="flex gap-2">
+<button class="p-3 md:p-4 rounded-full border border-outline-variant hover:bg-primary hover:text-white transition-all"><span class="material-symbols-outlined">west</span></button>
+<button class="p-3 md:p-4 rounded-full border border-outline-variant hover:bg-primary hover:text-white transition-all"><span class="material-symbols-outlined">east</span></button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="relative group cursor-pointer overflow-hidden rounded-xl">
+<img class="w-full h-[300px] md:h-[500px] object-cover transition-transform duration-700 group-hover:scale-110" data-alt="split screen comparison showing a dusty cluttered kitchen counter versus a sparkling clean organized kitchen counter with marble backsplash" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAw1gGvD0epd9M8qstHZd2zIruUReoTDSjpFvv6Tcxb2cFCC-TTrmfBP9-nekyVWAVQYRnSMJ2ZJC98kmcBXE7xuUBuK6b7QNsVZyczrF73NQgS079CKCKhHovu9UJTlP0aCO6ejibEOYobYbmi_NQdR0KuhDBaY1aDE-B4gOx1o7v4aekYOXS8zYEpOEZPMg1l3wTIytdjjyS0_-M2XlOO73eCVE_8Z9N47ZsD7w1pgqlYQdLKmIuPog-c4FFGVTjcPI5t1cbb50"/>
+<div class="absolute top-4 left-4 md:top-6 md:left-6 bg-black/40 backdrop-blur-md text-white px-3 md:px-4 py-1 rounded-full text-[10px] md:text-xs font-bold uppercase tracking-widest">Deep Clean Results</div>
+<div class="absolute bottom-0 inset-x-0 p-6 md:p-8 bg-gradient-to-t from-black/80 to-transparent text-white">
+<p class="text-lg md:text-xl font-bold">Modern Kitchen Restoration</p>
+<p class="text-xs md:text-sm opacity-70">Mon Mon Signature Deep Clean Package</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<img class="w-full h-40 md:h-full object-cover rounded-xl" data-alt="extreme close up of clean white bathroom grout and sparkling chrome faucet in a high-end home" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABMuVNb9GoFxOsOZLSn3h3Y4d1PABBJrAa6j5rT1zO4wNWo6WZMOBC9oWbdTNrrxehaZnNW5kum2Xov4XaTxYHKgiVd46qpf4MGC1vnUdnWsSbrrXsQ3qCWxUvLnkIt9vPF9f2rduE0LPlMhG7i5cLq1lh-wG4p34vmY7jBrkcywraafKZ7KRjPptZbP88LAmS4-MGgjo6LYqh9nqDlHSvp9yNR1G91W2eX-qNccRRcAu7IRGDCPKe1Mf6PuEoFhjIYT30K8lvdxM"/>
+<img class="w-full h-40 md:h-full object-cover rounded-xl" data-alt="wide shot of a perfectly tidied minimalist home office with clean lines and dust-free surfaces" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiHSQircY_QNYvztf56rb1rs2OVQUzdcUpg8DILNJyY64tG9O-m2NtRxZHG_0oym8SnnkimQWlSlevhBqS1eo_BeUTuB0W1G-FKrKwtXnZdMZRoVuV2I-wmSgrQoYy5RgGpbK8QWcvvKv0QCWw_9uQD_n70jve-Oz-bCe5_lz9vOhotAPyuXLNTlsLDbbUdgEOifSPJRv92uBhHAthCop3jt6E8mvRyENKgT-sdDK2iGhCHYzg6LEf29OlBcfxXZG63Z0qJgoPfjI"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-20 md:py-32 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="text-3xl md:text-4xl font-headline font-bold text-primary text-center mb-16 md:mb-20">Voices of the Sanctuary.</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Testimonial 1 -->
+<div class="bg-surface p-8 md:p-10 rounded-xl shadow-sm border border-outline-variant/10">
+<div class="flex gap-1 text-amber-500 mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface-variant italic leading-relaxed mb-8 text-sm md:text-base">"Finally, a cleaning service that understands the nuances of a luxury home. The attention to detail is truly editorial quality."</p>
+<div class="flex items-center gap-4">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="professional woman headshot, smiling warmly" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjaOQDi2NrbraydciCjvog01yVLwKMXbKVzQkX-revkE3Y_qJo6wOB4e7FhIoW8yJ0vW4XRJkIZ1VAH_G1FoT_VXzo8HpoDYcOvpeVOlORw6NBLGwD-IuL-jsAlGtCS6M9F6F5oOtdZQmaLCnbiFpV7vpEnl_d-pSt_Jy58RVR6VMSrpbCrfoZaGmeeKJR9rbKZxLlqBTS7atK-fUmvy0zMEJ_-yTwdGLNmfODgHefOOpvzeaWhsur4zlndIAs-7-TKvzAUkGMqlk"/>
+<div>
+<p class="font-bold text-primary text-sm md:text-base">Helena Vance</p>
+<p class="text-[10px] md:text-xs text-outline uppercase tracking-widest">Architect</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-surface p-8 md:p-10 rounded-xl shadow-sm border border-outline-variant/10">
+<div class="flex gap-1 text-amber-500 mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface-variant italic leading-relaxed mb-8 text-sm md:text-base">"I've tried many services, but The Pristine Editorial is in a class of its own. They treat my space with absolute reverence."</p>
+<div class="flex items-center gap-4">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="modern male entrepreneur headshot in studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAknyZIpKwkZFT9ZuCg4aOpvBRgNxOL65zEvJZccegODTywkoqLpZTy7Nf4P-vrs4vMwMaZQzSQDOF0h5MZM2H9_IcMwZLMtDALec8x853SdLdFmUZuQHMhjLkef8PxwE0noDn8NeLSMo93XQo14Z-QyRv9TntQ7QL7MC8yyYhnukWbSPgWC59RCR80eMaH_Znr80WHBAIIXmA9O-8NVCjwLv7d6sFHzUjf6L9aH5Nm7jQumY88WVBsoXWAfJrwyQdqVMHTcw_stYo"/>
+<div>
+<p class="font-bold text-primary text-sm md:text-base">Julian Thorne</p>
+<p class="text-[10px] md:text-xs text-outline uppercase tracking-widest">CEO, Altura Design</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="bg-surface p-8 md:p-10 rounded-xl shadow-sm border border-outline-variant/10">
+<div class="flex gap-1 text-amber-500 mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface-variant italic leading-relaxed mb-8 text-sm md:text-base">"The deep cleaning service brought my white linen sofa back to life. I wouldn't trust anyone else with my interiors."</p>
+<div class="flex items-center gap-4">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="elegant young woman headshot with artistic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3xaJWu4CFpO6CHevQGo59J5yU3tPW_ssSdOKe-cd_NSG1HL5kGji7YoQuo_LfqCj2uNC0JAiC3DChFu89oQQ9bp9U6-uD4FCGw19iR9bfkDbqCEUd6szPEDtFV7RsNAZSeOyEnYn7_553QHGCOb5JZB-7sLp6W9mW23c02OIMLAc7BV4UQEVen8wppowsl226ggp2tkwu5BGEeAWj6lqlB35gJX_kcQ822qhcTYWDBs4TRhMW-khMrGG3Wp6SpfPv94dpr3RFVFU"/>
+<div>
+<p class="font-bold text-primary text-sm md:text-base">Sienna Moretti</p>
+<p class="text-[10px] md:text-xs text-outline uppercase tracking-widest">Interior Designer</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Accordion -->
+<section class="py-20 md:py-32">
+<div class="max-w-3xl mx-auto px-6">
+<h2 class="text-3xl md:text-4xl font-headline font-bold text-primary text-center mb-12 md:mb-16">Common Enquiries.</h2>
+<div class="space-y-4">
+<div class="bg-surface-container-low rounded-xl overflow-hidden">
+<button class="w-full flex justify-between items-center px-6 md:px-8 py-5 md:py-6 text-left group">
+<span class="font-bold text-primary text-sm md:text-base">Do I need to be home during the service?</span>
+<span class="material-symbols-outlined text-primary group-hover:rotate-180 transition-transform">expand_more</span>
+</button>
+<div class="px-6 md:px-8 pb-6 text-on-surface-variant text-sm md:text-base">
+                        While we love meeting our clients, many provide key access or digital codes. Our team is fully bonded and insured for your peace of mind.
+                    </div>
+</div>
+<div class="bg-surface-container-low rounded-xl overflow-hidden">
+<button class="w-full flex justify-between items-center px-6 md:px-8 py-5 md:py-6 text-left group">
+<span class="font-bold text-primary text-sm md:text-base">Which cleaning products do you use?</span>
+<span class="material-symbols-outlined text-primary group-hover:rotate-180 transition-transform">expand_more</span>
+</button>
+</div>
+<div class="bg-surface-container-low rounded-xl overflow-hidden">
+<button class="w-full flex justify-between items-center px-6 md:px-8 py-5 md:py-6 text-left group">
+<span class="font-bold text-primary text-sm md:text-base">Can I schedule recurring editorial maintenance?</span>
+<span class="material-symbols-outlined text-primary group-hover:rotate-180 transition-transform">expand_more</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-20 md:py-32 px-6">
+<div class="max-w-7xl mx-auto bg-primary text-on-primary rounded-[2rem] md:rounded-[3rem] p-10 md:p-24 relative overflow-hidden text-center">
+<div class="relative z-10 max-w-3xl mx-auto">
+<h2 class="text-4xl md:text-6xl font-headline font-bold mb-8">Ready for a pristine home?</h2>
+<p class="text-lg md:text-xl opacity-80 mb-12">Experience the curated sanctuary you deserve. Book your first session in under 60 seconds.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-white text-primary px-8 md:px-10 py-4 md:py-5 rounded-xl font-bold text-lg hover:bg-surface-container transition-all">Book Your First Clean</button>
+<button class="border border-white/30 text-white px-8 md:px-10 py-4 md:py-5 rounded-xl font-bold text-lg hover:bg-white/10 transition-all">Consult with a Specialist</button>
+</div>
+</div>
+<!-- Decorative circle -->
+<div class="absolute -top-24 -right-24 w-64 md:w-96 h-64 md:h-96 bg-primary-container rounded-full opacity-20"></div>
+<div class="absolute -bottom-24 -left-24 w-64 md:w-96 h-64 md:h-96 bg-primary-container rounded-full opacity-20"></div>
+</div>
+</section>
+<!-- Footer (Shared Component Override) -->
+<footer class="w-full bg-[#FCF9F8] dark:bg-[#1C1B1B] py-12 px-8">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center border-t-0 mb-8">
+<div>
+<div class="font-manrope text-lg font-semibold text-[#005344] mb-2">Mon Mon</div>
+<p class="font-inter text-xs uppercase tracking-widest text-[#1C1B1B]/40 dark:text-[#FCF9F8]/40">© 2024 Mon Mon Cleaning. The Curated Sanctuary.</p>
+</div>
+<div class="flex flex-wrap gap-6 md:justify-end">
+<a class="font-inter text-xs uppercase tracking-widest text-[#1C1B1B]/40 dark:text-[#FCF9F8]/40 hover:text-[#005344] underline-offset-4 hover:underline transition-colors" href="#">Privacy Policy</a>
+<a class="font-inter text-xs uppercase tracking-widest text-[#1C1B1B]/40 dark:text-[#FCF9F8]/40 hover:text-[#005344] underline-offset-4 hover:underline transition-colors" href="#">Terms of Service</a>
+<a class="font-inter text-xs uppercase tracking-widest text-[#1C1B1B]/40 dark:text-[#FCF9F8]/40 hover:text-[#005344] underline-offset-4 hover:underline transition-colors" href="#">Contact Us</a>
+<a class="font-inter text-xs uppercase tracking-widest text-[#1C1B1B]/40 dark:text-[#FCF9F8]/40 hover:text-[#005344] underline-offset-4 hover:underline transition-colors" href="#">Careers</a>
+</div>
+</div>
+<div class="flex gap-4 md:justify-start">
+<a class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary" href="#"><span class="material-symbols-outlined text-sm">public</span></a>
+<a class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary" href="#"><span class="material-symbols-outlined text-sm">favorite</span></a>
+<a class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary" href="#"><span class="material-symbols-outlined text-sm">mail</span></a>
+</div>
+</div>
+</footer>
+</body></html>

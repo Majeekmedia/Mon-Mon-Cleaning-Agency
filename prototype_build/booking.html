@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Book Your Sanctuary | Mon Mon</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "surface-dim": "#dcd9d9",
+                        "surface-bright": "#fcf9f8",
+                        "tertiary": "#763527",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-container": "#4c6a62",
+                        "inverse-surface": "#313030",
+                        "surface-container": "#f0eded",
+                        "secondary": "#46645c",
+                        "primary": "#005344",
+                        "outline-variant": "#bec9c4",
+                        "secondary-fixed": "#c8eade",
+                        "secondary-fixed-dim": "#adcec3",
+                        "on-primary-fixed": "#00201a",
+                        "on-background": "#1c1b1b",
+                        "surface-tint": "#006b59",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#81d6c0",
+                        "tertiary-container": "#934c3c",
+                        "background": "#fcf9f8",
+                        "outline": "#6e7975",
+                        "primary-container": "#006d5b",
+                        "tertiary-fixed": "#ffdad3",
+                        "on-surface": "#1c1b1b",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb4a4",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-tertiary-fixed": "#3b0902",
+                        "on-secondary-fixed": "#01201a",
+                        "surface": "#fcf9f8",
+                        "surface-container-low": "#f6f3f2",
+                        "surface-container-high": "#eae7e7",
+                        "secondary-container": "#c8eade",
+                        "on-tertiary-fixed-variant": "#743425",
+                        "inverse-on-surface": "#f3f0ef",
+                        "on-primary-container": "#96ebd5",
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#ffd1c7",
+                        "on-primary-fixed-variant": "#005143",
+                        "on-primary": "#ffffff",
+                        "on-surface-variant": "#3e4945",
+                        "surface-variant": "#e5e2e1",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#9df3dc",
+                        "inverse-primary": "#81d6c0",
+                        "on-secondary-fixed-variant": "#2e4c44"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"],
+                        "manrope": ["Manrope"],
+                        "inter": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .ghost-border-15 {
+            border: 1px solid rgba(110, 121, 117, 0.15);
+        }
+        /* Custom responsive scrollbar for horizontal dates */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #00534420;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased pt-24 lg:pt-32 pb-48 lg:pb-20">
+
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#FCF9F8]/70 dark:bg-[#1C1B1B]/70 backdrop-blur-md">
+    <div class="flex justify-between items-center px-4 md:px-8 py-4 max-w-7xl mx-auto">
+        <a href="index.html" class="font-manrope text-2xl font-bold text-[#005344] dark:text-[#006D5B] tracking-tighter hover:underline">Mon Mon</a>
+        
+        <!-- Desktop Navigation -->
+        <div class="hidden md:flex items-center gap-6 lg:gap-8 font-manrope text-sm font-medium tracking-wide">
+            <a class="text-[#1C1B1B]/60 dark:text-[#FCF9F8]/60 hover:text-[#005344] transition-colors duration-300" href="index.html">Homepage</a>
+            <a class="text-[#1C1B1B]/60 dark:text-[#FCF9F8]/60 hover:text-[#005344] transition-colors duration-300" href="services.html">Services</a>
+            <a class="text-[#005344] dark:text-[#006D5B] after:block after:w-1 after:h-1 after:bg-[#005344] after:rounded-full after:mx-auto" href="booking.html">Booking</a>
+            <a class="text-[#1C1B1B]/60 dark:text-[#FCF9F8]/60 hover:text-[#005344] transition-colors duration-300" href="dashboard.html">Dashboard</a>
+            <a class="text-[#1C1B1B]/60 dark:text-[#FCF9F8]/60 hover:text-[#005344] transition-colors duration-300" href="my_bookings.html">My Bookings</a>
+        </div>
+        
+        <div class="flex items-center gap-3 md:gap-6">
+            <a href="index.html" class="hidden sm:block text-sm font-medium text-zinc-500 hover:text-[#005344] transition-all duration-300">Cancel Booking</a>
+            <span class="hidden sm:block h-4 w-[1px] bg-outline-variant/30"></span>
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[#005344]" style="font-variation-settings: 'FILL' 1;">shield</span>
+                <span class="hidden lg:inline text-[10px] font-label uppercase tracking-widest text-zinc-400">Secure Environment</span>
+            </div>
+            
+            <!-- Mobile Menu Trigger -->
+            <button class="md:hidden text-[#005344] p-2" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+    </div>
+    
+    <!-- Mobile Navigation Menu -->
+    <div class="hidden md:hidden bg-surface border-t border-outline-variant/30 px-6 py-4 flex flex-col gap-4 font-manrope text-sm font-medium shadow-xl" id="mobile-menu">
+        <a class="text-[#1C1B1B]/60" href="index.html">Homepage</a>
+        <a class="text-[#1C1B1B]/60" href="services.html">Services</a>
+        <a class="text-[#005344]" href="booking.html">Booking</a>
+        <a class="text-[#1C1B1B]/60" href="dashboard.html">Dashboard</a>
+        <a class="text-[#1C1B1B]/60" href="my_bookings.html">My Bookings</a>
+    </div>
+</nav>
+
+<main class="px-4 md:px-6 max-w-7xl mx-auto">
+    <header class="mb-8 md:mb-12 text-center lg:text-left">
+        <h1 class="font-headline text-3xl md:text-4xl lg:text-5xl font-extrabold text-primary mb-4 leading-tight tracking-tight">Curate Your <span class="text-primary-container">Experience</span></h1>
+        <p class="font-body text-zinc-500 max-w-xl mx-auto lg:mx-0 text-sm md:text-base font-light">Step into a world of restoration. Please provide the details of your sanctuary so we may prepare accordingly.</p>
+    </header>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+        <div class="lg:col-span-8 space-y-10 md:space-y-12">
+            
+            <!-- Progress Tracker -->
+            <nav class="flex items-center justify-between max-w-2xl mx-auto lg:mx-0 mb-6 lg:mb-12 relative px-2">
+                <div class="absolute top-4 md:top-5 left-6 right-6 h-[2px] bg-surface-container-highest -z-10"></div>
+                <div class="flex flex-col items-center gap-2 relative z-10">
+                    <div class="w-8 h-8 md:w-10 md:h-10 rounded-full bg-primary flex items-center justify-center text-on-primary font-bold text-xs shadow-lg shadow-primary/20 ring-4 ring-primary/10">1</div>
+                    <span class="text-[8px] md:text-[10px] uppercase tracking-widest font-bold text-primary">Service</span>
+                </div>
+                <div class="flex flex-col items-center gap-2 relative z-10">
+                    <div class="w-8 h-8 md:w-10 md:h-10 rounded-full bg-primary flex items-center justify-center text-on-primary font-bold text-xs shadow-lg shadow-primary/20 ring-4 ring-primary/10">2</div>
+                    <span class="text-[8px] md:text-[10px] uppercase tracking-widest font-bold text-primary">Schedule</span>
+                </div>
+                <div class="flex flex-col items-center gap-2 relative z-10">
+                    <div class="w-8 h-8 md:w-10 md:h-10 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-bold text-xs">3</div>
+                    <span class="text-[8px] md:text-[10px] uppercase tracking-widest font-bold text-zinc-400">Address</span>
+                </div>
+                <div class="flex flex-col items-center gap-2 relative z-10">
+                    <div class="w-8 h-8 md:w-10 md:h-10 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-bold text-xs">4</div>
+                    <span class="text-[8px] md:text-[10px] uppercase tracking-widest font-bold text-zinc-400">Payment</span>
+                </div>
+            </nav>
+
+            <section class="space-y-8">
+                <div class="flex items-baseline justify-between border-b border-surface-container-high pb-4">
+                    <h2 class="font-headline text-xl md:text-2xl font-bold text-primary">Property Details</h2>
+                    <span class="text-xs md:text-sm font-medium text-zinc-400">Step 2 of 4</span>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+                    <div class="space-y-3">
+                        <label class="block text-sm font-bold text-primary uppercase tracking-widest ml-1">Bedrooms</label>
+                        <div class="flex gap-1 md:gap-2 p-1.5 bg-surface-container-low rounded-xl">
+                            <button class="flex-1 py-3 text-sm font-medium rounded-lg hover:bg-surface-container-lowest transition-colors text-on-surface-variant">1</button>
+                            <button class="flex-1 py-3 text-sm font-medium rounded-lg hover:bg-surface-container-lowest transition-colors text-on-surface-variant">2</button>
+                            <button class="flex-1 py-3 text-sm font-medium bg-primary text-on-primary rounded-lg shadow-md">3</button>
+                            <button class="flex-1 py-3 text-sm font-medium rounded-lg hover:bg-surface-container-lowest transition-colors text-on-surface-variant">4+</button>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <label class="block text-sm font-bold text-primary uppercase tracking-widest ml-1">Bathrooms</label>
+                        <div class="flex gap-1 md:gap-2 p-1.5 bg-surface-container-low rounded-xl">
+                            <button class="flex-1 py-3 text-sm font-medium rounded-lg hover:bg-surface-container-lowest transition-colors text-on-surface-variant">1</button>
+                            <button class="flex-1 py-3 text-sm font-medium bg-primary text-on-primary rounded-lg shadow-md">2</button>
+                            <button class="flex-1 py-3 text-sm font-medium rounded-lg hover:bg-surface-container-lowest transition-colors text-on-surface-variant">3</button>
+                            <button class="flex-1 py-3 text-sm font-medium rounded-lg hover:bg-surface-container-lowest transition-colors text-on-surface-variant">4+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Date Selection -->
+                <div class="space-y-4 pt-4">
+                    <h3 class="font-headline text-sm font-bold uppercase tracking-widest text-primary mb-4">Preferred Date</h3>
+                    
+                    <!-- Desktop Calendar view -->
+                    <div class="hidden md:grid grid-cols-7 gap-2 bg-surface-container-low p-6 rounded-2xl">
+                        <div class="text-center text-[10px] font-bold text-zinc-400 uppercase tracking-widest mb-2">Mon</div>
+                        <div class="text-center text-[10px] font-bold text-zinc-400 uppercase tracking-widest mb-2">Tue</div>
+                        <div class="text-center text-[10px] font-bold text-zinc-400 uppercase tracking-widest mb-2">Wed</div>
+                        <div class="text-center text-[10px] font-bold text-zinc-400 uppercase tracking-widest mb-2">Thu</div>
+                        <div class="text-center text-[10px] font-bold text-zinc-400 uppercase tracking-widest mb-2">Fri</div>
+                        <div class="text-center text-[10px] font-bold text-zinc-400 uppercase tracking-widest mb-2">Sat</div>
+                        <div class="text-center text-[10px] font-bold text-zinc-400 uppercase tracking-widest mb-2">Sun</div>
+                        
+                        <div class="aspect-square flex items-center justify-center text-zinc-300 text-sm">28</div>
+                        <div class="aspect-square flex items-center justify-center text-zinc-300 text-sm">29</div>
+                        <div class="aspect-square flex items-center justify-center text-zinc-300 text-sm">30</div>
+                        <button class="aspect-square flex items-center justify-center text-sm rounded-xl hover:bg-primary-container hover:text-on-primary-container transition-colors font-medium text-on-surface-variant">1</button>
+                        <button class="aspect-square flex items-center justify-center text-sm rounded-xl hover:bg-primary-container hover:text-on-primary-container transition-colors font-medium text-on-surface-variant">2</button>
+                        <button class="aspect-square flex items-center justify-center text-sm rounded-xl hover:bg-primary-container hover:text-on-primary-container transition-colors font-medium text-on-surface-variant">3</button>
+                        <button class="aspect-square flex items-center justify-center text-sm rounded-xl hover:bg-primary-container hover:text-on-primary-container transition-colors font-medium text-on-surface-variant">4</button>
+                        <button class="aspect-square flex items-center justify-center text-sm rounded-xl hover:bg-primary-container hover:text-on-primary-container transition-colors font-medium text-on-surface-variant">5</button>
+                        <button class="aspect-square flex items-center justify-center text-sm rounded-xl hover:bg-primary-container hover:text-on-primary-container transition-colors font-medium text-on-surface-variant">6</button>
+                        <button class="aspect-square flex items-center justify-center text-sm rounded-xl hover:bg-primary-container hover:text-on-primary-container transition-colors font-medium text-on-surface-variant">7</button>
+                        <button class="aspect-square flex items-center justify-center text-sm rounded-xl hover:bg-primary-container hover:text-on-primary-container transition-colors font-medium text-on-surface-variant">8</button>
+                        <button class="aspect-square flex items-center justify-center text-sm rounded-xl hover:bg-primary-container hover:text-on-primary-container transition-colors font-medium text-on-surface-variant">9</button>
+                        <button class="aspect-square flex items-center justify-center text-sm rounded-xl hover:bg-primary-container hover:text-on-primary-container transition-colors font-medium text-on-surface-variant">10</button>
+                        <button class="aspect-square flex items-center justify-center text-sm rounded-xl hover:bg-primary-container hover:text-on-primary-container transition-colors font-medium text-on-surface-variant">11</button>
+                        <button class="aspect-square flex items-center justify-center text-sm bg-primary text-on-primary rounded-xl font-bold shadow-lg shadow-primary/20">12</button>
+                        <button class="aspect-square flex items-center justify-center text-sm rounded-xl hover:bg-primary-container hover:text-on-primary-container transition-colors font-medium text-on-surface-variant">13</button>
+                        <button class="aspect-square flex items-center justify-center text-sm rounded-xl hover:bg-primary-container hover:text-on-primary-container transition-colors font-medium text-on-surface-variant">14</button>
+                    </div>
+
+                    <!-- Mobile Horizontal Scroll Dates -->
+                    <div class="md:hidden flex space-x-3 overflow-x-auto no-scrollbar pb-4 -mx-4 px-4">
+                        <div class="flex-shrink-0 w-20 py-4 rounded-2xl bg-primary text-on-primary flex flex-col items-center justify-center transition-all scale-105 shadow-xl shadow-primary/20">
+                            <span class="text-[10px] uppercase font-medium">Oct</span>
+                            <span class="text-3xl font-headline font-bold">24</span>
+                            <span class="text-xs font-medium">Thu</span>
+                        </div>
+                        <div class="flex-shrink-0 w-20 py-4 rounded-2xl bg-surface-container-low text-on-surface-variant flex flex-col items-center justify-center transition-all active:scale-95 border border-transparent hover:border-outline-variant">
+                            <span class="text-[10px] uppercase font-medium">Oct</span>
+                            <span class="text-3xl font-headline font-bold">25</span>
+                            <span class="text-xs font-medium">Fri</span>
+                        </div>
+                        <div class="flex-shrink-0 w-20 py-4 rounded-2xl bg-surface-container-low text-on-surface-variant flex flex-col items-center justify-center transition-all active:scale-95 border border-transparent hover:border-outline-variant">
+                            <span class="text-[10px] uppercase font-medium">Oct</span>
+                            <span class="text-3xl font-headline font-bold">26</span>
+                            <span class="text-xs font-medium">Sat</span>
+                        </div>
+                        <div class="flex-shrink-0 w-20 py-4 rounded-2xl bg-surface-container-low text-on-surface-variant flex flex-col items-center justify-center transition-all active:scale-95 border border-transparent hover:border-outline-variant">
+                            <span class="text-[10px] uppercase font-medium">Oct</span>
+                            <span class="text-3xl font-headline font-bold">27</span>
+                            <span class="text-xs font-medium">Sun</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Arrival Window -->
+                <div class="space-y-4 pt-4">
+                    <h3 class="font-headline text-sm font-bold uppercase tracking-widest text-primary mb-4">Arrival Window</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <button class="p-5 text-left rounded-[20px] bg-surface-container-lowest border-[1.5px] border-primary flex flex-col group transition-all shadow-sm">
+                            <span class="material-symbols-outlined text-primary mb-2 text-3xl">wb_sunny</span>
+                            <span class="font-headline font-bold text-lg text-on-surface mb-1">Morning</span>
+                            <span class="text-xs text-on-surface-variant">08:00 AM — 11:00 AM</span>
+                        </button>
+                        <button class="p-5 text-left rounded-[20px] bg-surface-container-low border border-transparent hover:border-outline flex flex-col group transition-all active:scale-95">
+                            <span class="material-symbols-outlined text-on-surface-variant mb-2 text-3xl">light_mode</span>
+                            <span class="font-headline font-bold text-lg text-on-surface mb-1">Midday</span>
+                            <span class="text-xs text-on-surface-variant">11:00 AM — 02:00 PM</span>
+                        </button>
+                        <button class="p-5 text-left rounded-[20px] bg-surface-container-low border border-transparent hover:border-outline flex flex-col group transition-all active:scale-95">
+                            <span class="material-symbols-outlined text-on-surface-variant mb-2 text-3xl">partly_cloudy_day</span>
+                            <span class="font-headline font-bold text-lg text-on-surface mb-1">Afternoon</span>
+                            <span class="text-xs text-on-surface-variant">02:00 PM — 05:00 PM</span>
+                        </button>
+                        <button class="p-5 text-left rounded-[20px] bg-surface-container-low opacity-50 flex flex-col cursor-not-allowed border border-transparent">
+                            <span class="material-symbols-outlined text-on-surface-variant mb-2 text-3xl">nights_stay</span>
+                            <span class="font-headline font-bold text-lg text-on-surface mb-1">Evening</span>
+                            <span class="text-xs text-on-surface-variant text-red-500 font-medium">Fully Booked</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service Details Details -->
+                <div class="space-y-4 pt-4">
+                    <h3 class="font-headline text-sm font-bold uppercase tracking-widest text-primary mb-4">Service Details</h3>
+                    <div class="space-y-5">
+                        <div class="relative">
+                            <label class="absolute -top-2.5 left-4 px-2 bg-surface text-[10px] font-bold uppercase tracking-widest text-primary z-10 transition-all">Entry Method</label>
+                            <select class="w-full p-4 bg-surface-container-low border border-transparent rounded-xl font-body text-sm text-on-surface focus:ring-2 focus:ring-primary focus:border-transparent focus:bg-surface-container-lowest appearance-none transition-all cursor-pointer">
+                                <option>I will be home</option>
+                                <option>Key under the mat</option>
+                                <option>Digital lock code</option>
+                                <option>Concierge desk</option>
+                            </select>
+                            <span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none">expand_more</span>
+                        </div>
+                        <div class="relative">
+                            <label class="absolute -top-2.5 left-4 px-2 bg-surface text-[10px] font-bold uppercase tracking-widest text-primary z-10 transition-all">Additional Notes</label>
+                            <textarea class="w-full p-4 bg-surface-container-low border border-transparent rounded-xl font-body text-sm text-on-surface placeholder:text-zinc-400 focus:ring-2 focus:ring-primary focus:border-transparent focus:bg-surface-container-lowest transition-all" placeholder="Tell us about pets or specific high-touch areas..." rows="3"></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Enhancements -->
+                <div class="space-y-4 pt-4">
+                    <h3 class="font-headline text-sm font-bold uppercase tracking-widest text-primary mb-4">Bespoke Enhancements</h3>
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4">
+                        <label class="group relative flex flex-col items-center justify-center p-6 bg-surface-container-lowest ghost-border-15 rounded-2xl cursor-pointer hover:bg-emerald-50 transition-all">
+                            <input class="absolute top-4 right-4 w-4 h-4 rounded border-outline text-primary focus:ring-primary" type="checkbox"/>
+                            <span class="material-symbols-outlined text-primary mb-3 text-3xl">ac_unit</span>
+                            <span class="text-xs md:text-sm font-semibold text-center leading-tight">Inside Fridge</span>
+                            <span class="text-[10px] text-zinc-400 mt-1">+$35.00</span>
+                        </label>
+                        <label class="group relative flex flex-col items-center justify-center p-6 bg-emerald-50 border-2 border-primary/20 rounded-2xl cursor-pointer shadow-sm">
+                            <input checked class="absolute top-4 right-4 w-4 h-4 rounded border-primary text-primary focus:ring-primary" type="checkbox"/>
+                            <span class="material-symbols-outlined text-primary mb-3 text-3xl">window</span>
+                            <span class="text-xs md:text-sm font-semibold text-center leading-tight">Interior Windows</span>
+                            <span class="text-[10px] text-zinc-400 mt-1">+$45.00</span>
+                        </label>
+                        <label class="group relative flex flex-col items-center justify-center p-6 bg-surface-container-lowest ghost-border-15 rounded-2xl cursor-pointer hover:bg-emerald-50 transition-all">
+                            <input class="absolute top-4 right-4 w-4 h-4 rounded border-outline text-primary focus:ring-primary" type="checkbox"/>
+                            <span class="material-symbols-outlined text-primary mb-3 text-3xl">flatware</span>
+                            <span class="text-xs md:text-sm font-semibold text-center leading-tight">Inside Oven</span>
+                            <span class="text-[10px] text-zinc-400 mt-1">+$40.00</span>
+                        </label>
+                        <label class="group relative flex flex-col items-center justify-center p-6 bg-surface-container-lowest ghost-border-15 rounded-2xl cursor-pointer hover:bg-emerald-50 transition-all">
+                            <input class="absolute top-4 right-4 w-4 h-4 rounded border-outline text-primary focus:ring-primary" type="checkbox"/>
+                            <span class="material-symbols-outlined text-primary mb-3 text-3xl">local_laundry_service</span>
+                            <span class="text-xs md:text-sm font-semibold text-center leading-tight">Laundry Load</span>
+                            <span class="text-[10px] text-zinc-400 mt-1">+$25.00</span>
+                        </label>
+                        <label class="group relative flex flex-col items-center justify-center p-6 bg-surface-container-lowest ghost-border-15 rounded-2xl cursor-pointer hover:bg-emerald-50 transition-all">
+                            <input class="absolute top-4 right-4 w-4 h-4 rounded border-outline text-primary focus:ring-primary" type="checkbox"/>
+                            <span class="material-symbols-outlined text-primary mb-3 text-3xl">pets</span>
+                            <span class="text-xs md:text-sm font-semibold text-center leading-tight">Pet Hair Deep Clean</span>
+                            <span class="text-[10px] text-zinc-400 mt-1">+$55.00</span>
+                        </label>
+                        <label class="group relative flex flex-col items-center justify-center p-6 bg-surface-container-lowest ghost-border-15 rounded-2xl cursor-pointer hover:bg-emerald-50 transition-all">
+                            <input class="absolute top-4 right-4 w-4 h-4 rounded border-outline text-primary focus:ring-primary" type="checkbox"/>
+                            <span class="material-symbols-outlined text-primary mb-3 text-3xl">inventory_2</span>
+                            <span class="text-xs md:text-sm font-semibold text-center leading-tight">Organization</span>
+                            <span class="text-[10px] text-zinc-400 mt-1">+$65.00</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Recommended Add-on Mobile -->
+                <div class="md:hidden p-6 bg-primary-container rounded-3xl relative overflow-hidden text-on-primary-container mt-6">
+                    <div class="relative z-10 max-w-[60%]">
+                        <h4 class="font-headline font-extrabold text-xl mb-1">Eco-Safe Plus</h4>
+                        <p class="text-[11px] opacity-90 mb-4 font-light">Add organic aromatherapy finish for a scent of cedar and sage.</p>
+                        <button class="px-4 py-2 bg-on-primary-container text-primary-container font-bold text-[10px] uppercase rounded-full tracking-widest hover:scale-105 transition-transform">Add +$15</button>
+                    </div>
+                    <div class="absolute -right-10 -bottom-10 w-48 h-48 bg-primary/20 rounded-full blur-3xl"></div>
+                    <img alt="Clean aromatherapy diffuser" class="absolute top-0 right-0 h-full w-1/2 object-cover mix-blend-overlay grayscale contrast-125" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-S98joaSTi72_fCQQ38ZSkqgW1rbfMl3LIqgtto-qXZ0fYLZsz5zt0Tmu_UWPXhW4zfgCx-C_HBnAGPUHEP345Z4R8M1Rtzn7qNCHHs1faj36JMKwLyCphjelTXxIIufIhUaSUkUnL6cNBesz_aTuyx8gzgXa7yby2chyI4AM5Soqu_8660iDJOayHa8fT8o7KSsW52qcHQ82ZNlhbbdzDBa1BZwL3K_FN-XCilAIOuPWLOoqAzdZQ0gX0XlZHLATKPhPptHJniU"/>
+                </div>
+
+            </section>
+        </div>
+
+        <aside class="hidden lg:block lg:col-span-4 sticky top-28 mb-12 lg:mb-0">
+            <div class="bg-surface-container-low rounded-[2rem] p-8 space-y-8 shadow-sm">
+                <h3 class="font-headline text-xl font-bold text-primary">Order Summary</h3>
+                
+                <div class="space-y-5">
+                    <div class="flex justify-between items-center group">
+                        <div class="flex flex-col">
+                            <span class="text-sm font-bold text-on-surface">Signature Sanctuary Clean</span>
+                            <span class="text-[10px] text-zinc-400 uppercase tracking-widest font-bold mt-1">3 Bed, 2 Bath</span>
+                        </div>
+                        <span class="text-base font-bold text-on-surface">$240.00</span>
+                    </div>
+                    <div class="flex justify-between items-center text-primary bg-emerald-50/50 p-3 rounded-lg -mx-3 px-3">
+                        <div class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-[18px]">check_circle</span>
+                            <span class="text-sm font-semibold">Interior Windows</span>
+                        </div>
+                        <span class="text-sm font-bold">$45.00</span>
+                    </div>
+                    
+                    <div class="h-[1px] bg-outline-variant/30 my-6"></div>
+                    
+                    <div class="space-y-3">
+                        <div class="flex justify-between text-xs font-medium text-zinc-500">
+                            <span>Subtotal</span>
+                            <span>$285.00</span>
+                        </div>
+                        <div class="flex justify-between text-xs font-medium text-zinc-500">
+                            <span>Wellness Fee (Tax)</span>
+                            <span>$22.80</span>
+                        </div>
+                        <div class="flex justify-between items-end pt-4">
+                            <span class="text-base font-bold text-on-surface-variant">Total Investment</span>
+                            <div class="text-right">
+                                <span class="text-2xl font-headline font-extrabold text-primary block leading-none">$307.80</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-4 pt-2">
+                    <p class="text-[10px] font-bold text-zinc-400 uppercase tracking-widest">Payment Method</p>
+                    <div class="grid grid-cols-2 gap-3">
+                        <button class="flex items-center justify-center gap-2 py-3 px-4 bg-surface-container-lowest ghost-border-15 rounded-xl hover:bg-zinc-100 transition-colors border-2 border-primary/10">
+                            <span class="material-symbols-outlined text-[20px] text-primary">credit_card</span>
+                            <span class="text-xs font-bold text-primary">Card</span>
+                        </button>
+                        <button class="flex items-center justify-center gap-2 py-3 px-4 bg-black text-white rounded-xl hover:opacity-90 transition-opacity drop-shadow-md">
+                            <span class="text-xs font-bold w-full text-center">Pay With </span>
+                        </button>
+                    </div>
+                </div>
+
+                <a class="block w-full text-center py-4 px-6 bg-gradient-to-r from-primary to-primary-container text-on-primary font-headline font-bold rounded-xl shadow-xl shadow-primary/20 active:scale-95 transition-transform drop-shadow-lg" href="dashboard.html">
+                    Secure Checkout
+                </a>
+
+                <div class="flex flex-col items-center gap-2 text-center pt-2">
+                    <div class="flex gap-1">
+                        <span class="material-symbols-outlined text-[12px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-[12px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-[12px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-[12px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-[12px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+                    </div>
+                    <p class="text-[11px] text-zinc-500 leading-relaxed italic px-2">"The most tranquil booking process I've ever experienced. Highly recommended."</p>
+                </div>
+            </div>
+        </aside>
+    </div>
+</main>
+
+<footer class="w-full py-12 px-4 md:px-8 border-t border-outline-variant/30 bg-[#FCF9F8] dark:bg-[#1C1B1B] hidden lg:block">
+    <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center border-t-0 pb-8">
+            <div class="flex flex-col gap-2">
+                <a href="index.html" class="font-manrope text-lg font-semibold text-[#005344] hover:underline block">Mon Mon</a>
+                <p class="font-inter text-xs uppercase tracking-widest text-[#1C1B1B]/40 dark:text-[#FCF9F8]/40">© 2024 Mon Mon Cleaning. The Mon Mon Editorial.</p>
+            </div>
+            <div class="flex flex-wrap gap-x-8 gap-y-4 md:justify-end">
+                <a class="font-inter text-xs uppercase tracking-widest text-[#1C1B1B]/40 hover:text-[#005344] transition-colors underline-offset-4 hover:underline" href="#">Privacy Policy</a>
+                <a class="font-inter text-xs uppercase tracking-widest text-[#1C1B1B]/40 hover:text-[#005344] transition-colors underline-offset-4 hover:underline" href="#">Terms of Service</a>
+                <a class="font-inter text-xs uppercase tracking-widest text-[#1C1B1B]/40 hover:text-[#005344] transition-colors underline-offset-4 hover:underline" href="#">Contact Us</a>
+                <a class="font-inter text-xs uppercase tracking-widest text-[#1C1B1B]/40 hover:text-[#005344] transition-colors underline-offset-4 hover:underline" href="#">Careers</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Sticky Summary Drawer (Mobile Bottom Bar) -->
+<div class="fixed bottom-0 left-0 w-full z-50 lg:hidden font-manrope">
+    <div class="h-6 bg-gradient-to-t from-surface to-transparent"></div>
+    <div class="bg-surface-container-lowest px-6 pt-6 pb-8 rounded-t-[2.5rem] shadow-[0_-15px_40px_rgba(0,0,0,0.05)] border-t border-surface-container-highest">
+        <div class="flex items-center justify-between mb-6">
+            <div>
+                <h4 class="font-headline font-extrabold text-2xl text-on-surface">$307.80</h4>
+                <p class="text-[10px] uppercase tracking-widest text-primary font-bold mt-1">Signature Sanctuary Clean</p>
+            </div>
+            <button class="flex items-center space-x-1 text-primary bg-emerald-50 px-3 py-1.5 rounded-full hover:bg-emerald-100 transition-colors">
+                <span class="text-xs font-bold uppercase tracking-widest">Details</span>
+                <span class="material-symbols-outlined text-sm font-bold">keyboard_arrow_up</span>
+            </button>
+        </div>
+        <button class="w-full py-4 bg-gradient-to-r from-primary to-primary-container text-on-primary rounded-2xl font-headline font-bold text-lg shadow-xl shadow-primary/20 active:scale-95 transition-transform" onclick="window.location.href='dashboard.html'">
+            Checkout 
+            <span class="material-symbols-outlined text-sm align-middle ml-1">arrow_forward</span>
+        </button>
+        <p class="text-center mt-4 text-[10px] text-zinc-400 font-medium tracking-wide flex items-center justify-center gap-1">
+            <span class="material-symbols-outlined text-[14px]">lock</span>
+            Secure checkout powered by Stripe
+        </p>
+    </div>
+</div>
+
+</body>
+</html>
